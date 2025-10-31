@@ -1,0 +1,16 @@
+* G:\Mon Drive\241212 - Projet industriel\05 - simu pspice TI\filtre d'entrée\filtre2.asc
+R§Zcable N001 0 50
+rmuxin N001 0 55
+Rtransil N004 0 0.2
+C_transil N001 N004 14p
+Vperi N001 0 SINE(0 0 1k) AC 1 Rser=1000
+cmuxin N001 0 5p
+C1 0 N003 150n
+L1 N001 N002 1µ
+cmuxout N001 0 50p
+R1 N003 0 1k
+R2 N003 N002 5
+* Vcc-Vee = 3.3- -3.3V =6.6V
+.ac oct 1000 20 100Meg
+.backanno
+.end

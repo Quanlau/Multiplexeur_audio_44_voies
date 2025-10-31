@@ -1,0 +1,115 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "637-20ABPE"
+   (description "Heat Sinks High-Efficiency Heatsink For Vertical Board Mounting for TO-220, 50.8mm Height")
+   (family "ANA")
+   (package "63720ABPE")
+   (attribute "Datasheet Link" "https://componentsearchengine.com/Datasheets/1/637-20ABPE.pdf")
+   (attribute "Geometry.Height" "50.8mm")
+   (attribute "Manufacturer_Name" "Wakefield Thermal")
+   (attribute "Manufacturer_Part_Number" "637-20ABPE")
+   (attribute "Mouser Part Number" "567-637-20ABPE")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wakefield-Vette/637-20ABPE/?qs=1%252ByrAFyf4wH6gpmw0pe9%2FQ%3D%3D")
+   (attribute "Arrow Part Number" "")
+   (attribute "Arrow Price/Stock" "")
+   (gate
+    (symbol "637-20ABPE")
+    (pin "1" 1 PS)
+    (pin "2" 2 PS)
+   )
+  )
+  (symbol "637-20ABPE"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 600 100) (pt 600 -200) (pt 200 -200) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "63720ABPE"
+   (units MM)
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -5.25 8.12)
+      (pt 30.65 8.12)
+      (pt 30.65 -8.12)
+      (pt -5.25 -8.12)
+      (pt -5.25 8.12))))
+   (layer TASM
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -4.75 7.62)
+      (pt -4.75 -7.62)
+      (pt 4.75 -7.62)
+      (pt 4.75 -0.8)
+      (pt 20.65 -0.8)
+      (pt 20.65 -7.62)
+      (pt 30.15 -7.62)
+      (pt 30.15 7.62)
+      (pt 20.65 7.62)
+      (pt 20.65 0.8)
+      (pt 4.75 0.8)
+      (pt 4.75 7.62)
+      (pt -4.75 7.62))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt 4.75 0.8)
+      (pt 4.75 7.62)
+      (pt -4.75 7.62)
+      (pt -4.75 -7.62)
+      (pt 4.75 -7.62)
+      (pt 4.75 -0.8)
+      (pt 20.65 -0.8)
+      (pt 20.65 -7.62)
+      (pt 30.15 -7.62)
+      (pt 30.15 7.62)
+      (pt 20.65 7.62)
+      (pt 20.65 0.8)
+      (pt 4.75 0.8))))
+   (leg 1 (pt 0.000 0.000) (padstack 0))
+   (leg 2 (pt 25.400 0.000) (padstack 0))
+   (padstack 0
+    (hole 2.6)
+    (plated true)
+    (pad (layer TCOP) (round 3.900))
+    (pad (layer INNER) (round 3.900))
+    (pad (layer BCOP) (round 3.900))
+   )
+   (model "637-20ABPE.stp"
+    (euler 0 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

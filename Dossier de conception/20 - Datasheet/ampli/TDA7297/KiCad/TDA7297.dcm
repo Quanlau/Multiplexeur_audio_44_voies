@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TDA7297
+D Audio Amplifiers 15W Dual Bridge Amp
+K
+F https://www.st.com/resource/en/datasheet/tda7297.pdf
+$ENDCMP
+#
+#End Doc Library

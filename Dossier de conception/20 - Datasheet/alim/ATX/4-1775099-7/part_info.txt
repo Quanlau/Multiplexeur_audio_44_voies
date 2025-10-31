@@ -1,0 +1,9 @@
+Manufacturer=TE Connectivity
+PartNumber=4-1775099-7
+PartCategory=Connector
+PackageCategory=Other
+PinCount=20
+Version=2.2
+Released=2023-05-02 10:34:30
+Downloaded=2025-02-17 14:25:16
+3D=Y

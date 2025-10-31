@@ -1,0 +1,9 @@
+Manufacturer=Wakefield Thermal
+PartNumber=637-20ABPE
+PartCategory=Undefined or Miscellaneous
+PackageCategory=Other
+PinCount=2
+Version=1.1
+Released=2020-01-07 09:31:44
+Downloaded=2025-02-07 20:05:08
+3D=Y

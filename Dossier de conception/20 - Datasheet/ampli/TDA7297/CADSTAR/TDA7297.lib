@@ -1,0 +1,18 @@
+.TDA7297 :1 ;Audio Amplifiers 15W Dual Bridge Amp
+TDA7297
+*STM IC
+*NGS
+*PLB 1="OUT1+" 2="OUT1-" 3="VCC_1" 4="IN1" 5="N.C._1" 6="MUTE" 7="ST-BY" 8="PW-GND" 9="S-GND" 10="N.C._2" 11="N.C._3" 12="IN2" 13="VCC_2" 14="OUT2-" 15="OUT2+"
+*MXP 15
+*DFN TDA7297
+~!Manufacturer_Name (STMicroelectronics)
+~!Manufacturer_Part_Number (TDA7297)
+~!Mouser Part Number (511-TDA7297)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/STMicroelectronics/TDA7297?qs=JquAdH79urblF9VEwQKE5Q%3D%3D)
+~!Arrow Part Number (TDA7297)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/tda7297/stmicroelectronics?region=nac)
+~!Link Datasheet (https://www.st.com/resource/en/datasheet/tda7297.pdf)
+~!Height (17.75mm)
+~!3D_Model (TDA7297)
+TDA7297
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 11.1!U 12.1!U 13.1!U 14.1!U 15.1!U 

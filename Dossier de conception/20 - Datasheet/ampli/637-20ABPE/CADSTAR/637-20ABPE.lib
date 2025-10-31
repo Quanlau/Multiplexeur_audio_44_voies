@@ -1,0 +1,18 @@
+.637-20ABPE :1 ;Heat Sinks High-Efficiency Heatsink For Vertical Board Mounting for TO-220, 50.8mm Height
+"63720ABPE"
+*STM U
+*NGS
+*PLB 1="1" 2="2"
+*MXP 2
+*DFN 637-20ABPE
+~!Manufacturer_Name (Wakefield Thermal)
+~!Manufacturer_Part_Number (637-20ABPE)
+~!Mouser Part Number (567-637-20ABPE)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Wakefield-Vette/637-20ABPE/?qs=1%252ByrAFyf4wH6gpmw0pe9%2FQ%3D%3D)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://componentsearchengine.com/Datasheets/1/637-20ABPE.pdf)
+~!Height (50.8mm)
+~!3D_Model (637-20ABPE)
+"637-20ABPE"
+1.1!U 2.1!U 

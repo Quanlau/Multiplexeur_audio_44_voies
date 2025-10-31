@@ -1,0 +1,1249 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="0" reaStep="5000000" animate="1" >
+
+<item itemtype="Subcircuit" CircId="74HC138-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-768,-200" rotation="0" hflip="1" vflip="1" label="74HC138-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-768,-504" rotation="0" hflip="1" vflip="1" label="74HC4051-2" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-3" mainComp="false" Show_id="true" Show_Val="false" Pos="-768,-392" rotation="0" hflip="1" vflip="1" label="74HC4051-3" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Header" CircId="Header-10" mainComp="false" Show_id="false" Show_Val="false" Pos="-896,-160" rotation="180" hflip="1" vflip="1" label="Header-10" idLabPos="-16,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Size="8 _Pins" Down="false" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-14" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,-536" rotation="0" hflip="1" vflip="1" label="74HC4051-14" idLabPos="-10.5793,158.317" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-15" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,-448" rotation="0" hflip="1" vflip="1" label="74HC4051-15" idLabPos="-6.21755,-18.1713" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-16" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,-336" rotation="0" hflip="1" vflip="1" label="74HC4051-16" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-17" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,-248" rotation="0" hflip="1" vflip="1" label="74HC4051-17" idLabPos="-11.29,-15.6673" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-18" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,64" rotation="0" hflip="1" vflip="1" label="74HC4051-18" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-19" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,152" rotation="0" hflip="1" vflip="1" label="74HC4051-19" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-20" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,-136" rotation="0" hflip="1" vflip="1" label="74HC4051-20" idLabPos="-21.8949,150.39" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-21" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,-48" rotation="0" hflip="1" vflip="1" label="74HC4051" idLabPos="-12.2144,-14.2321" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-22" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,464" rotation="0" hflip="1" vflip="1" label="74HC4051-22" idLabPos="-1.39939,-17.4344" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-23" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,552" rotation="0" hflip="1" vflip="1" label="74HC4051-23" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-24" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,264" rotation="0" hflip="1" vflip="1" label="74HC4051-24" idLabPos="-10.0818,-13.5515" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Subcircuit" CircId="74HC4051-25" mainComp="false" Show_id="true" Show_Val="false" Pos="-248,352" rotation="0" hflip="1" vflip="1" label="74HC4051-25" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Ground" CircId="Ground-103" mainComp="false" Show_id="false" Show_Val="false" Pos="-800,-128" rotation="0" hflip="1" vflip="1" label="Ground-103" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-105" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-784,-80" rotation="-90" hflip="1" vflip="1" label="Rail-105" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-106" mainComp="false" Show_id="false" Show_Val="false" Pos="-784,-296" rotation="0" hflip="1" vflip="1" label="Ground-106" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Subcircuit" CircId="Uno-108" mainComp="false" Show_id="true" Show_Val="false" Pos="-1164,-460" rotation="-90" hflip="1" vflip="1" label="Uno-108" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega328-109" Frequency="16 MHz" Program="essaitxt.hex" Auto_Load="false" saveEepr="true" MainMcu="true" SerialMon="1" />
+</item>
+
+<item itemtype="Ground" CircId="Ground-109" mainComp="false" Show_id="false" Show_Val="false" Pos="-1060,-244" rotation="0" hflip="1" vflip="1" label="Ground-109" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="LAnalizer" CircId="LAnalizer-119" mainComp="false" Show_id="false" Show_Val="false" Pos="-972,60" rotation="0" hflip="1" vflip="1" label="LAnalizer-119" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _px" Basic_Y="135 _px" BufferSize="100000" connectGnd="true" InputImped="10 MΩ" TimDiv="30000000000000" TimPos="7262969588" VolDiv="0.15" Tunnels=",,,,,,,," Trigger="9" TimeStep="1000 _ps" AutoExport="false" TresholdR="2.5 V" Bus="false,false,false,false,false,false,false,false," TresholdF="2.5 V" />
+
+<item itemtype="AudioOut" CircId="AudioOut-133" mainComp="false" Show_id="false" Show_Val="false" Pos="-916,-456" rotation="180" hflip="1" vflip="-1" label="AudioOut-133" idLabPos="-20,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="8 Ω" Frequency="1 kHz" />
+
+<item itemtype="AudioOut" CircId="AudioOut-134" mainComp="false" Show_id="false" Show_Val="false" Pos="-916,-344" rotation="180" hflip="1" vflip="-1" label="AudioOut-134" idLabPos="-20,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="8 Ω" Frequency="1 kHz" />
+
+<item itemtype="Ground" CircId="Ground-135" mainComp="false" Show_id="false" Show_Val="false" Pos="-884,-320" rotation="0" hflip="1" vflip="1" label="Ground-135" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-136" mainComp="false" Show_id="false" Show_Val="false" Pos="-884,-432" rotation="0" hflip="1" vflip="1" label="Ground-136" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="WaveGen" CircId="WaveGen-155" mainComp="false" Show_id="true" Show_Val="false" Pos="-224,-864" rotation="-270" hflip="-1" vflip="1" label="V01" idLabPos="-53.4464,-8.84484" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_1.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-158" mainComp="false" Show_id="true" Show_Val="false" Pos="-204,-864" rotation="-270" hflip="1" vflip="1" label="V02" idLabPos="-36.389,8.39787" labelrot="540" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_2.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-159" mainComp="false" Show_id="true" Show_Val="false" Pos="-164,-864" rotation="-270" hflip="-1" vflip="1" label="V04" idLabPos="-53.2977,-8.45919" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_4.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-160" mainComp="false" Show_id="true" Show_Val="false" Pos="-184,-864" rotation="-270" hflip="-1" vflip="1" label="V03" idLabPos="-52.8809,-8.04957" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_3.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-161" mainComp="false" Show_id="true" Show_Val="false" Pos="-124,-864" rotation="450" hflip="1" vflip="1" label="V06" idLabPos="-37.4018,8.70555" labelrot="540" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_6.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-162" mainComp="false" Show_id="true" Show_Val="false" Pos="-84,-864" rotation="90" hflip="1" vflip="1" label="V08" idLabPos="-35.8221,8.45628" labelrot="540" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_8.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-163" mainComp="false" Show_id="true" Show_Val="false" Pos="-144,-864" rotation="-270" hflip="-1" vflip="1" label="V05" idLabPos="-53.5846,-7.3009" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_5.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-164" mainComp="false" Show_id="true" Show_Val="false" Pos="-104,-864" rotation="-270" hflip="-1" vflip="1" label="V07" idLabPos="-53.3453,-7.9187" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_7.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-165" mainComp="false" Show_id="true" Show_Val="false" Pos="-44,-864" rotation="90" hflip="1" vflip="1" label="V10" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_10.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-166" mainComp="false" Show_id="true" Show_Val="false" Pos="76,-864" rotation="-270" hflip="1" vflip="1" label="V16" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_16.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-167" mainComp="false" Show_id="true" Show_Val="false" Pos="16,-864" rotation="-270" hflip="-1" vflip="1" label="V13" idLabPos="-52.8266,-8.03261" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_13.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-168" mainComp="false" Show_id="true" Show_Val="false" Pos="36,-864" rotation="-270" hflip="1" vflip="1" label="V14" idLabPos="-36.1197,7.64646" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_14.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-169" mainComp="false" Show_id="true" Show_Val="false" Pos="-4,-864" rotation="-270" hflip="1" vflip="1" label="V12" idLabPos="-36.167,8.99398" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_12.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-170" mainComp="false" Show_id="true" Show_Val="false" Pos="56,-864" rotation="-270" hflip="-1" vflip="1" label="V15" idLabPos="-53.0485,-7.85754" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_15.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-171" mainComp="false" Show_id="true" Show_Val="false" Pos="-24,-864" rotation="-270" hflip="-1" vflip="1" label="V11" idLabPos="-52.7404,-9.04466" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_11.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-172" mainComp="false" Show_id="true" Show_Val="false" Pos="-64,-864" rotation="-270" hflip="-1" vflip="1" label="V09" idLabPos="-53.0787,-7.86949" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_9.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-173" mainComp="false" Show_id="true" Show_Val="false" Pos="116,-864" rotation="-270" hflip="1" vflip="1" label="V18" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_18.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-174" mainComp="false" Show_id="true" Show_Val="false" Pos="356,-864" rotation="90" hflip="1" vflip="1" label="V30" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_30.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-175" mainComp="false" Show_id="true" Show_Val="false" Pos="236,-864" rotation="90" hflip="1" vflip="1" label="V24" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_24.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-176" mainComp="false" Show_id="true" Show_Val="false" Pos="176,-864" rotation="-270" hflip="1" vflip="1" label="V21" idLabPos="-37.1264,8.21824" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_21.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-177" mainComp="false" Show_id="true" Show_Val="false" Pos="196,-864" rotation="-270" hflip="1" vflip="1" label="V22" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_22.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-178" mainComp="false" Show_id="true" Show_Val="false" Pos="296,-864" rotation="-270" hflip="1" vflip="1" label="V27" idLabPos="-37.0101,8.72464" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_27.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-179" mainComp="false" Show_id="true" Show_Val="false" Pos="256,-864" rotation="-270" hflip="1" vflip="1" label="V25" idLabPos="-37.0101,8.72464" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_25.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-180" mainComp="false" Show_id="true" Show_Val="false" Pos="316,-864" rotation="90" hflip="1" vflip="1" label="V28" idLabPos="-36.3203,9.03929" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_28.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-181" mainComp="false" Show_id="true" Show_Val="false" Pos="376,-864" rotation="-270" hflip="1" vflip="1" label="V31" idLabPos="-35.8071,9.88757" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_31.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-182" mainComp="false" Show_id="true" Show_Val="false" Pos="156,-864" rotation="90" hflip="1" vflip="1" label="V20" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_20.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-183" mainComp="false" Show_id="true" Show_Val="false" Pos="216,-864" rotation="-270" hflip="1" vflip="1" label="V23" idLabPos="-35.8071,8.68457" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_23.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-185" mainComp="false" Show_id="true" Show_Val="false" Pos="336,-864" rotation="-270" hflip="1" vflip="1" label="V29" idLabPos="-35.787,9.50661" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_29.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-186" mainComp="false" Show_id="true" Show_Val="false" Pos="136,-864" rotation="-270" hflip="1" vflip="1" label="V19" idLabPos="-35.798,9.08296" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_19.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-187" mainComp="false" Show_id="true" Show_Val="false" Pos="96,-864" rotation="-630" hflip="1" vflip="1" label="V17" idLabPos="-34.8705,9.88496" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_17.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-188" mainComp="false" Show_id="true" Show_Val="false" Pos="416,-864" rotation="-630" hflip="-1" vflip="1" label="V33" idLabPos="-52.2481,-8.93939" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_33.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-189" mainComp="false" Show_id="true" Show_Val="false" Pos="456,-864" rotation="-270" hflip="-1" vflip="1" label="V35" idLabPos="-53.0501,-8.53839" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_35.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-191" mainComp="false" Show_id="true" Show_Val="false" Pos="576,-864" rotation="-270" hflip="-1" vflip="1" label="V41" idLabPos="-53.4711,-8.91935" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_41.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-192" mainComp="false" Show_id="true" Show_Val="false" Pos="636,-864" rotation="90" hflip="1" vflip="1" label="V44" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_44.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-195" mainComp="false" Show_id="true" Show_Val="false" Pos="596,-864" rotation="90" hflip="1" vflip="1" label="V42" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_42.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-196" mainComp="false" Show_id="true" Show_Val="false" Pos="616,-864" rotation="-270" hflip="-1" vflip="1" label="V43" idLabPos="-52.3205,-8.42702" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_43.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-198" mainComp="false" Show_id="true" Show_Val="false" Pos="476,-864" rotation="90" hflip="1" vflip="1" label="V36" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_36.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-201" mainComp="false" Show_id="true" Show_Val="false" Pos="556,-864" rotation="90" hflip="1" vflip="1" label="V40" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_40.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-202" mainComp="false" Show_id="true" Show_Val="false" Pos="516,-864" rotation="450" hflip="1" vflip="1" label="V38" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_38.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-203" mainComp="false" Show_id="true" Show_Val="false" Pos="496,-864" rotation="-270" hflip="-1" vflip="1" label="V37" idLabPos="-52.629,-8.13739" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_37.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-204" mainComp="false" Show_id="true" Show_Val="false" Pos="436,-864" rotation="90" hflip="1" vflip="1" label="V34" idLabPos="-35.3754,9.71553" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_34.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-275" mainComp="false" Show_id="true" Show_Val="false" Pos="396,-864" rotation="90" hflip="1" vflip="1" label="V32" idLabPos="-36.167,8.74468" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_32.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="Bus" CircId="Bus-279" mainComp="false" Show_id="true" Show_Val="false" Pos="-168,-472" rotation="0" hflip="1" vflip="1" label="V1L-V8L" idLabPos="-17.7317,-4.17241" labelrot="0" valLabPos="-10.8363,-2.37601" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-315" mainComp="false" Show_id="true" Show_Val="false" Pos="-168,-384" rotation="0" hflip="1" vflip="1" label="V1R-V8R" idLabPos="-16.6603,-1.67531" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-316" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,-272" rotation="0" hflip="1" vflip="1" label="Bus-316" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-317" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,-184" rotation="0" hflip="1" vflip="1" label="Bus-317" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-318" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,-72" rotation="0" hflip="1" vflip="1" label="Bus-318" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-319" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,16" rotation="0" hflip="1" vflip="1" label="Bus-319" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-320" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,128" rotation="0" hflip="1" vflip="1" label="Bus-320" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-321" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,216" rotation="0" hflip="1" vflip="1" label="Bus-321" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-322" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,328" rotation="0" hflip="1" vflip="1" label="Bus-322" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-323" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,416" rotation="0" hflip="1" vflip="1" label="Bus-323" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-324" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,528" rotation="0" hflip="1" vflip="1" label="Bus-324" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-325" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,616" rotation="0" hflip="1" vflip="1" label="Bus-325" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="WaveGen" CircId="WaveGen-336" mainComp="false" Show_id="true" Show_Val="false" Pos="536,-864" rotation="-270" hflip="-1" vflip="1" label="V39" idLabPos="-53.431,-9.08582" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_39.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="Bus" CircId="Bus-337" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,-688" rotation="90" hflip="-1" vflip="1" label="Bus-337" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-338" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,-688" rotation="90" hflip="-1" vflip="1" label="Bus-338" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-344" mainComp="false" Show_id="false" Show_Val="false" Pos="152,-688" rotation="90" hflip="-1" vflip="1" label="Bus-344" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-350" mainComp="false" Show_id="false" Show_Val="false" Pos="632,-688" rotation="90" hflip="-1" vflip="1" label="Bus-350" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-351" mainComp="false" Show_id="false" Show_Val="false" Pos="312,-688" rotation="90" hflip="-1" vflip="1" label="Bus-351" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-352" mainComp="false" Show_id="false" Show_Val="false" Pos="472,-688" rotation="90" hflip="-1" vflip="1" label="Bus-352" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-354" mainComp="false" Show_id="false" Show_Val="false" Pos="-160,-688" rotation="90" hflip="1" vflip="1" label="Bus-354" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-361" mainComp="false" Show_id="false" Show_Val="false" Pos="0,-688" rotation="-270" hflip="1" vflip="1" label="Bus-361" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-362" mainComp="false" Show_id="false" Show_Val="false" Pos="160,-688" rotation="90" hflip="1" vflip="1" label="Bus-362" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-363" mainComp="false" Show_id="false" Show_Val="false" Pos="320,-688" rotation="90" hflip="1" vflip="1" label="Bus-363" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-364" mainComp="false" Show_id="false" Show_Val="false" Pos="480,-688" rotation="90" hflip="1" vflip="1" label="Bus-364" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="Bus" CircId="Bus-365" mainComp="false" Show_id="false" Show_Val="false" Pos="640,-688" rotation="90" hflip="1" vflip="1" label="Bus-365" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Num_Bits="8 _bits" Start_Bit="0" />
+
+<item itemtype="WaveGen" CircId="WaveGen-366" mainComp="false" Show_id="true" Show_Val="false" Pos="276,-864" rotation="90" hflip="1" vflip="1" label="v26" idLabPos="-36.3203,9.03929" labelrot="180" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="0 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_26.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="Switch" CircId="Switch-408" mainComp="false" Show_id="false" Show_Val="false" Pos="-840,-464" rotation="0" hflip="1" vflip="1" label="Switch-408" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="true" DT="false" Poles="1" />
+
+<item itemtype="Switch" CircId="Switch-409" mainComp="false" Show_id="false" Show_Val="false" Pos="-848,-352" rotation="0" hflip="1" vflip="1" label="Switch-409" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="true" DT="false" Poles="1" />
+
+<item itemtype="Ground" CircId="Ground-486" mainComp="false" Show_id="false" Show_Val="false" Pos="-720,-424" rotation="0" hflip="1" vflip="1" label="Ground-486" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-488" mainComp="false" Show_id="false" Show_Val="false" Pos="-720,-308" rotation="0" hflip="1" vflip="1" label="Ground-488" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="SerialTerm" CircId="SerialTerm-668" mainComp="false" Show_id="false" Show_Val="false" Pos="-1276,-496" rotation="0" hflip="-1" vflip="1" label="SerialTerm-668" idLabPos="-20,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Baudrate="9600 _Bd" DataBits="8 _bits" StopBits="1 _bits" SerialMon="true" />
+
+<item itemtype="WaveGen" CircId="WaveGen-669" mainComp="false" Show_id="true" Show_Val="false" Pos="744,-792" rotation="-270" hflip="-1" vflip="1" label="99" idLabPos="-55.0691,-5.97493" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Wav" Freq="24 kHz" Phase="1 _º" Steps="1 _Steps" Duty="50 _%" File="G:\Mon Drive\241212 - Projet industriel\06 - Prog arduino\simulide\son\nombre_99.wav" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="Node" CircId="Node-4" mainComp="false" Pos="-808,-384" />
+
+<item itemtype="Node" CircId="Node-5" mainComp="false" Pos="-800,-376" />
+
+<item itemtype="Node" CircId="Node-6" mainComp="false" Pos="-792,-368" />
+
+<item itemtype="Node" CircId="Node-11" mainComp="false" Pos="-808,-192" />
+
+<item itemtype="Node" CircId="Node-12" mainComp="false" Pos="-800,-184" />
+
+<item itemtype="Node" CircId="Node-13" mainComp="false" Pos="-792,-176" />
+
+<item itemtype="Node" CircId="Node-26" mainComp="false" Pos="-296,-128" />
+
+<item itemtype="Node" CircId="Node-27" mainComp="false" Pos="-296,-240" />
+
+<item itemtype="Node" CircId="Node-28" mainComp="false" Pos="-288,-232" />
+
+<item itemtype="Node" CircId="Node-29" mainComp="false" Pos="-288,-120" />
+
+<item itemtype="Node" CircId="Node-30" mainComp="false" Pos="-280,-112" />
+
+<item itemtype="Node" CircId="Node-31" mainComp="false" Pos="-280,-224" />
+
+<item itemtype="Node" CircId="Node-32" mainComp="false" Pos="-296,-440" />
+
+<item itemtype="Node" CircId="Node-33" mainComp="false" Pos="-296,-328" />
+
+<item itemtype="Node" CircId="Node-34" mainComp="false" Pos="-288,-320" />
+
+<item itemtype="Node" CircId="Node-35" mainComp="false" Pos="-288,-432" />
+
+<item itemtype="Node" CircId="Node-40" mainComp="false" Pos="-280,-424" />
+
+<item itemtype="Node" CircId="Node-41" mainComp="false" Pos="-280,-312" />
+
+<item itemtype="Node" CircId="Node-42" mainComp="false" Pos="-280,488" />
+
+<item itemtype="Node" CircId="Node-43" mainComp="false" Pos="-280,376" />
+
+<item itemtype="Node" CircId="Node-44" mainComp="false" Pos="-288,368" />
+
+<item itemtype="Node" CircId="Node-45" mainComp="false" Pos="-288,480" />
+
+<item itemtype="Node" CircId="Node-46" mainComp="false" Pos="-296,472" />
+
+<item itemtype="Node" CircId="Node-47" mainComp="false" Pos="-296,360" />
+
+<item itemtype="Node" CircId="Node-48" mainComp="false" Pos="-280,288" />
+
+<item itemtype="Node" CircId="Node-49" mainComp="false" Pos="-280,176" />
+
+<item itemtype="Node" CircId="Node-50" mainComp="false" Pos="-288,168" />
+
+<item itemtype="Node" CircId="Node-51" mainComp="false" Pos="-288,280" />
+
+<item itemtype="Node" CircId="Node-52" mainComp="false" Pos="-296,272" />
+
+<item itemtype="Node" CircId="Node-53" mainComp="false" Pos="-296,160" />
+
+<item itemtype="Node" CircId="Node-54" mainComp="false" Pos="-280,-24" />
+
+<item itemtype="Node" CircId="Node-55" mainComp="false" Pos="-280,88" />
+
+<item itemtype="Node" CircId="Node-56" mainComp="false" Pos="-288,-32" />
+
+<item itemtype="Node" CircId="Node-57" mainComp="false" Pos="-288,80" />
+
+<item itemtype="Node" CircId="Node-58" mainComp="false" Pos="-296,72" />
+
+<item itemtype="Node" CircId="Node-59" mainComp="false" Pos="-296,-40" />
+
+<item itemtype="Node" CircId="Node-60" mainComp="false" Pos="-296,-120" />
+
+<item itemtype="Node" CircId="Node-62" mainComp="false" Pos="-280,-104" />
+
+<item itemtype="Node" CircId="Node-104" mainComp="false" Pos="-784,-152" />
+
+<item itemtype="Node" CircId="Node-107" mainComp="false" Pos="-784,-328" />
+
+<item itemtype="Node" CircId="Node-487" mainComp="false" Pos="-720,-444" />
+
+<item itemtype="Node" CircId="Node-490" mainComp="false" Pos="-720,-332" />
+
+<item itemtype="Node" CircId="Node-389" mainComp="false" Pos="-264,416" />
+
+<item itemtype="Node" CircId="Node-568" mainComp="false" Pos="-272,-384" />
+
+<item itemtype="Node" CircId="Node-386" mainComp="false" Pos="-264,-184" />
+
+<item itemtype="Node" CircId="Node-387" mainComp="false" Pos="-264,16" />
+
+<item itemtype="Node" CircId="Node-388" mainComp="false" Pos="-264,216" />
+
+<item itemtype="Node" CircId="Node-390" mainComp="false" Pos="-264,616" />
+
+<item itemtype="Node" CircId="Node-599" mainComp="false" Pos="-224,-764" />
+
+<item itemtype="Node" CircId="Node-600" mainComp="false" Pos="-216,-756" />
+
+<item itemtype="Node" CircId="Node-601" mainComp="false" Pos="-208,-748" />
+
+<item itemtype="Node" CircId="Node-602" mainComp="false" Pos="-200,-740" />
+
+<item itemtype="Node" CircId="Node-603" mainComp="false" Pos="-192,-732" />
+
+<item itemtype="Node" CircId="Node-604" mainComp="false" Pos="-184,-724" />
+
+<item itemtype="Node" CircId="Node-605" mainComp="false" Pos="-176,-716" />
+
+<item itemtype="Node" CircId="Node-607" mainComp="false" Pos="-168,-708" />
+
+<item itemtype="Node" CircId="Node-609" mainComp="false" Pos="-64,-764" />
+
+<item itemtype="Node" CircId="Node-610" mainComp="false" Pos="-56,-756" />
+
+<item itemtype="Node" CircId="Node-611" mainComp="false" Pos="-48,-748" />
+
+<item itemtype="Node" CircId="Node-612" mainComp="false" Pos="-40,-740" />
+
+<item itemtype="Node" CircId="Node-613" mainComp="false" Pos="-32,-732" />
+
+<item itemtype="Node" CircId="Node-614" mainComp="false" Pos="-24,-724" />
+
+<item itemtype="Node" CircId="Node-615" mainComp="false" Pos="-16,-716" />
+
+<item itemtype="Node" CircId="Node-616" mainComp="false" Pos="-8,-708" />
+
+<item itemtype="Node" CircId="Node-617" mainComp="false" Pos="96,-764" />
+
+<item itemtype="Node" CircId="Node-619" mainComp="false" Pos="104,-756" />
+
+<item itemtype="Node" CircId="Node-620" mainComp="false" Pos="112,-748" />
+
+<item itemtype="Node" CircId="Node-621" mainComp="false" Pos="120,-740" />
+
+<item itemtype="Node" CircId="Node-622" mainComp="false" Pos="128,-732" />
+
+<item itemtype="Node" CircId="Node-623" mainComp="false" Pos="136,-724" />
+
+<item itemtype="Node" CircId="Node-624" mainComp="false" Pos="144,-716" />
+
+<item itemtype="Node" CircId="Node-625" mainComp="false" Pos="152,-708" />
+
+<item itemtype="Node" CircId="Node-626" mainComp="false" Pos="256,-764" />
+
+<item itemtype="Node" CircId="Node-627" mainComp="false" Pos="264,-756" />
+
+<item itemtype="Node" CircId="Node-628" mainComp="false" Pos="272,-748" />
+
+<item itemtype="Node" CircId="Node-629" mainComp="false" Pos="280,-740" />
+
+<item itemtype="Node" CircId="Node-630" mainComp="false" Pos="288,-732" />
+
+<item itemtype="Node" CircId="Node-631" mainComp="false" Pos="296,-724" />
+
+<item itemtype="Node" CircId="Node-632" mainComp="false" Pos="304,-716" />
+
+<item itemtype="Node" CircId="Node-633" mainComp="false" Pos="312,-708" />
+
+<item itemtype="Node" CircId="Node-634" mainComp="false" Pos="416,-764" />
+
+<item itemtype="Node" CircId="Node-635" mainComp="false" Pos="424,-756" />
+
+<item itemtype="Node" CircId="Node-636" mainComp="false" Pos="432,-748" />
+
+<item itemtype="Node" CircId="Node-637" mainComp="false" Pos="440,-740" />
+
+<item itemtype="Node" CircId="Node-638" mainComp="false" Pos="448,-732" />
+
+<item itemtype="Node" CircId="Node-639" mainComp="false" Pos="456,-724" />
+
+<item itemtype="Node" CircId="Node-641" mainComp="false" Pos="464,-716" />
+
+<item itemtype="Node" CircId="Node-642" mainComp="false" Pos="472,-708" />
+
+<item itemtype="Node" CircId="Node-643" mainComp="false" Pos="576,-764" />
+
+<item itemtype="Node" CircId="Node-653" mainComp="false" Pos="592,-748" />
+
+<item itemtype="Node" CircId="Node-654" mainComp="false" Pos="600,-740" />
+
+<item itemtype="Node" CircId="Node-659" mainComp="false" Pos="584,-756" />
+
+<item itemtype="Node" CircId="Node-670" mainComp="false" Pos="656,-724" />
+
+<item itemtype="Node" CircId="Node-685" mainComp="false" Pos="616,-724" />
+
+<item itemtype="Node" CircId="Node-687" mainComp="false" Pos="624,-724" />
+
+<item itemtype="Node" CircId="Node-688" mainComp="false" Pos="632,-724" />
+
+<item itemtype="Node" CircId="Node-690" mainComp="false" Pos="664,-724" />
+
+<item itemtype="Node" CircId="Node-691" mainComp="false" Pos="648,-724" />
+
+<item itemtype="Node" CircId="Node-692" mainComp="false" Pos="640,-724" />
+
+<item itemtype="Node" CircId="Node-61" mainComp="false" Pos="-288,-112" />
+
+<item itemtype="Node" CircId="Node-731" mainComp="false" Pos="-876,-464" />
+
+<item itemtype="Node" CircId="Node-732" mainComp="false" Pos="-868,-352" />
+
+<item itemtype="Node" CircId="Node-734" mainComp="false" Pos="-1164,-168" />
+
+<item itemtype="Node" CircId="Node-735" mainComp="false" Pos="-1156,-160" />
+
+<item itemtype="Node" CircId="Node-736" mainComp="false" Pos="-1148,-152" />
+
+<item itemtype="Node" CircId="Node-737" mainComp="false" Pos="-1140,-192" />
+
+<item itemtype="Node" CircId="Node-739" mainComp="false" Pos="-1132,-184" />
+
+<item itemtype="Node" CircId="Node-740" mainComp="false" Pos="-1124,-176" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="74HC4051-3-S0" endpinid="Node-4-1" pointList="-776,-384,-808,-384" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="74HC4051-2-S0" endpinid="Node-4-0" pointList="-776,-496,-808,-496,-808,-384" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="74HC4051-2-S1" endpinid="Node-5-0" pointList="-776,-488,-800,-488,-800,-376" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Node-5-2" endpinid="74HC4051-3-S1" pointList="-800,-376,-776,-376" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="74HC4051-3-S2" endpinid="Node-6-1" pointList="-776,-368,-792,-368" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="Node-6-2" endpinid="74HC4051-2-S2" pointList="-792,-368,-792,-480,-776,-480" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="Node-4-2" endpinid="Node-11-0" pointList="-808,-384,-808,-192" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="Node-11-2" endpinid="74HC138-1-A0" pointList="-808,-192,-776,-192" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Header-10-pin6" endpinid="Node-12-1" pointList="-888,-184,-800,-184" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="Node-5-1" endpinid="Node-12-0" pointList="-800,-376,-800,-184" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="Node-12-2" endpinid="74HC138-1-A1" pointList="-800,-184,-776,-184" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="Header-10-pin5" endpinid="Node-13-1" pointList="-888,-176,-792,-176" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="74HC138-1-A2" endpinid="Node-13-0" pointList="-776,-176,-792,-176" />
+
+<item itemtype="Connector" uid="Connector-29" startpinid="Node-13-2" endpinid="Node-6-0" pointList="-792,-176,-792,-368" />
+
+<item itemtype="Connector" uid="Connector-49" startpinid="Node-26-1" endpinid="Node-27-1" pointList="-296,-128,-296,-240" />
+
+<item itemtype="Connector" uid="Connector-50" startpinid="74HC4051-20-S0" endpinid="Node-26-0" pointList="-256,-128,-296,-128" />
+
+<item itemtype="Connector" uid="Connector-53" startpinid="Node-27-2" endpinid="74HC4051-17-S0" pointList="-296,-240,-256,-240" />
+
+<item itemtype="Connector" uid="Connector-54" startpinid="Node-28-1" endpinid="Node-29-1" pointList="-288,-232,-288,-120" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="Node-28-2" endpinid="74HC4051-17-S1" pointList="-288,-232,-256,-232" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="74HC4051-20-S1" endpinid="Node-29-0" pointList="-256,-120,-288,-120" />
+
+<item itemtype="Connector" uid="Connector-59" startpinid="Node-30-1" endpinid="Node-31-1" pointList="-280,-112,-280,-224" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Node-30-2" endpinid="74HC4051-20-S2" pointList="-280,-112,-256,-112" />
+
+<item itemtype="Connector" uid="Connector-62" startpinid="74HC4051-17-S2" endpinid="Node-31-0" pointList="-256,-224,-280,-224" />
+
+<item itemtype="Connector" uid="Connector-64" startpinid="Node-32-1" endpinid="Node-33-1" pointList="-296,-440,-296,-328" />
+
+<item itemtype="Connector" uid="Connector-65" startpinid="74HC4051-14-S0" endpinid="Node-32-0" pointList="-256,-528,-296,-528,-296,-440" />
+
+<item itemtype="Connector" uid="Connector-66" startpinid="Node-32-2" endpinid="74HC4051-15-S0" pointList="-296,-440,-256,-440" />
+
+<item itemtype="Connector" uid="Connector-67" startpinid="74HC4051-16-S0" endpinid="Node-33-0" pointList="-256,-328,-296,-328" />
+
+<item itemtype="Connector" uid="Connector-68" startpinid="Node-33-2" endpinid="Node-27-0" pointList="-296,-328,-296,-240" />
+
+<item itemtype="Connector" uid="Connector-69" startpinid="Node-34-1" endpinid="Node-35-1" pointList="-288,-320,-288,-432" />
+
+<item itemtype="Connector" uid="Connector-71" startpinid="Node-34-2" endpinid="Node-28-0" pointList="-288,-320,-288,-232" />
+
+<item itemtype="Connector" uid="Connector-72" startpinid="74HC4051-14-S1" endpinid="Node-35-0" pointList="-256,-520,-288,-520,-288,-432" />
+
+<item itemtype="Connector" uid="Connector-73" startpinid="Node-35-2" endpinid="74HC4051-15-S1" pointList="-288,-432,-256,-432" />
+
+<item itemtype="Connector" uid="Connector-86" startpinid="74HC4051-16-S1" endpinid="Node-34-0" pointList="-256,-320,-288,-320" />
+
+<item itemtype="Connector" uid="Connector-87" startpinid="Node-40-1" endpinid="Node-41-1" pointList="-280,-424,-280,-312" />
+
+<item itemtype="Connector" uid="Connector-88" startpinid="74HC4051-15-S2" endpinid="Node-40-0" pointList="-256,-424,-280,-424" />
+
+<item itemtype="Connector" uid="Connector-89" startpinid="Node-40-2" endpinid="74HC4051-14-S2" pointList="-280,-424,-280,-512,-256,-512" />
+
+<item itemtype="Connector" uid="Connector-90" startpinid="Node-31-2" endpinid="Node-41-0" pointList="-280,-224,-280,-312" />
+
+<item itemtype="Connector" uid="Connector-91" startpinid="Node-41-2" endpinid="74HC4051-16-S2" pointList="-280,-312,-256,-312" />
+
+<item itemtype="Connector" uid="Connector-92" startpinid="Node-42-1" endpinid="Node-43-1" pointList="-280,488,-280,376" />
+
+<item itemtype="Connector" uid="Connector-93" startpinid="74HC4051-23-S2" endpinid="Node-42-0" pointList="-256,576,-280,576,-280,488" />
+
+<item itemtype="Connector" uid="Connector-94" startpinid="Node-42-2" endpinid="74HC4051-22-S2" pointList="-280,488,-256,488" />
+
+<item itemtype="Connector" uid="Connector-95" startpinid="74HC4051-25-S2" endpinid="Node-43-0" pointList="-256,376,-280,376" />
+
+<item itemtype="Connector" uid="Connector-97" startpinid="Node-44-1" endpinid="Node-45-1" pointList="-288,368,-288,480" />
+
+<item itemtype="Connector" uid="Connector-99" startpinid="Node-44-2" endpinid="74HC4051-25-S1" pointList="-288,368,-256,368" />
+
+<item itemtype="Connector" uid="Connector-100" startpinid="74HC4051-22-S1" endpinid="Node-45-0" pointList="-256,480,-288,480" />
+
+<item itemtype="Connector" uid="Connector-101" startpinid="Node-45-2" endpinid="74HC4051-23-S1" pointList="-288,480,-288,568,-256,568" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="Node-46-1" endpinid="Node-47-1" pointList="-296,472,-296,360" />
+
+<item itemtype="Connector" uid="Connector-103" startpinid="74HC4051-22-S0" endpinid="Node-46-0" pointList="-256,472,-296,472" />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="Node-46-2" endpinid="74HC4051-23-S0" pointList="-296,472,-296,560,-256,560" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="Node-47-2" endpinid="74HC4051-25-S0" pointList="-296,360,-256,360" />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="Node-48-1" endpinid="Node-49-1" pointList="-280,288,-280,176" />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="Node-43-2" endpinid="Node-48-0" pointList="-280,376,-280,288" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="Node-48-2" endpinid="74HC4051-24-S2" pointList="-280,288,-256,288" />
+
+<item itemtype="Connector" uid="Connector-110" startpinid="74HC4051-19-S2" endpinid="Node-49-0" pointList="-256,176,-280,176" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="Node-50-1" endpinid="Node-51-1" pointList="-288,168,-288,280" />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="Node-50-2" endpinid="74HC4051-19-S1" pointList="-288,168,-256,168" />
+
+<item itemtype="Connector" uid="Connector-115" startpinid="74HC4051-24-S1" endpinid="Node-51-0" pointList="-256,280,-288,280" />
+
+<item itemtype="Connector" uid="Connector-116" startpinid="Node-51-2" endpinid="Node-44-0" pointList="-288,280,-288,368" />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="Node-52-1" endpinid="Node-53-1" pointList="-296,272,-296,160" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="74HC4051-24-S0" endpinid="Node-52-0" pointList="-256,272,-296,272" />
+
+<item itemtype="Connector" uid="Connector-119" startpinid="Node-52-2" endpinid="Node-47-0" pointList="-296,272,-296,360" />
+
+<item itemtype="Connector" uid="Connector-121" startpinid="Node-53-2" endpinid="74HC4051-19-S0" pointList="-296,160,-256,160" />
+
+<item itemtype="Connector" uid="Connector-122" startpinid="Node-54-1" endpinid="Node-55-1" pointList="-280,-24,-280,88" />
+
+<item itemtype="Connector" uid="Connector-123" startpinid="74HC4051-21-S2" endpinid="Node-54-0" pointList="-256,-24,-280,-24" />
+
+<item itemtype="Connector" uid="Connector-125" startpinid="Node-49-2" endpinid="Node-55-0" pointList="-280,176,-280,88" />
+
+<item itemtype="Connector" uid="Connector-126" startpinid="Node-55-2" endpinid="74HC4051-18-S2" pointList="-280,88,-256,88" />
+
+<item itemtype="Connector" uid="Connector-127" startpinid="Node-56-1" endpinid="Node-57-1" pointList="-288,-32,-288,80" />
+
+<item itemtype="Connector" uid="Connector-129" startpinid="Node-56-2" endpinid="74HC4051-21-S1" pointList="-288,-32,-256,-32" />
+
+<item itemtype="Connector" uid="Connector-130" startpinid="74HC4051-18-S1" endpinid="Node-57-0" pointList="-256,80,-288,80" />
+
+<item itemtype="Connector" uid="Connector-131" startpinid="Node-57-2" endpinid="Node-50-0" pointList="-288,80,-288,168" />
+
+<item itemtype="Connector" uid="Connector-132" startpinid="Node-58-1" endpinid="Node-59-1" pointList="-296,72,-296,-40" />
+
+<item itemtype="Connector" uid="Connector-133" startpinid="74HC4051-18-S0" endpinid="Node-58-0" pointList="-256,72,-296,72" />
+
+<item itemtype="Connector" uid="Connector-134" startpinid="Node-58-2" endpinid="Node-53-0" pointList="-296,72,-296,160" />
+
+<item itemtype="Connector" uid="Connector-136" startpinid="Node-59-2" endpinid="74HC4051-21-S0" pointList="-296,-40,-256,-40" />
+
+<item itemtype="Connector" uid="Connector-139" startpinid="Node-26-2" endpinid="Node-60-0" pointList="-296,-128,-296,-120" />
+
+<item itemtype="Connector" uid="Connector-140" startpinid="Node-60-2" endpinid="Node-59-0" pointList="-296,-120,-296,-40" />
+
+<item itemtype="Connector" uid="Connector-145" startpinid="Node-54-2" endpinid="Node-62-0" pointList="-280,-24,-280,-104" />
+
+<item itemtype="Connector" uid="Connector-146" startpinid="Node-62-2" endpinid="Node-30-0" pointList="-280,-104,-280,-112" />
+
+<item itemtype="Connector" uid="Connector-284" startpinid="74HC4051-17-Z" endpinid="74HC4051-3-Y1" pointList="-256,-208,-360,-208,-360,-376,-728,-376" />
+
+<item itemtype="Connector" uid="Connector-312" startpinid="74HC4051-20-Z" endpinid="74HC4051-2-Y2" pointList="-256,-96,-368,-96,-368,-480,-728,-480" />
+
+<item itemtype="Connector" uid="Connector-313" startpinid="74HC4051-21-Z" endpinid="74HC4051-3-Y2" pointList="-256,-8,-376,-8,-376,-368,-728,-368" />
+
+<item itemtype="Connector" uid="Connector-314" startpinid="74HC4051-18-Z" endpinid="74HC4051-2-Y3" pointList="-256,104,-384,104,-384,-472,-728,-472" />
+
+<item itemtype="Connector" uid="Connector-315" startpinid="74HC4051-3-Y3" endpinid="74HC4051-19-Z" pointList="-728,-360,-392,-360,-392,192,-256,192" />
+
+<item itemtype="Connector" uid="Connector-316" startpinid="74HC4051-2-Y4" endpinid="74HC4051-24-Z" pointList="-728,-464,-400,-464,-400,304,-256,304" />
+
+<item itemtype="Connector" uid="Connector-317" startpinid="74HC4051-25-Z" endpinid="74HC4051-3-Y4" pointList="-256,392,-408,392,-408,-352,-728,-352" />
+
+<item itemtype="Connector" uid="Connector-319" startpinid="74HC4051-23-Z" endpinid="74HC4051-3-Y5" pointList="-256,592,-424,592,-424,-344,-728,-344" />
+
+<item itemtype="Connector" uid="Connector-321" startpinid="Ground-103-Gnd" endpinid="Node-104-1" pointList="-800,-144,-800,-152,-784,-152" />
+
+<item itemtype="Connector" uid="Connector-322" startpinid="74HC138-1-!E1" endpinid="Node-104-0" pointList="-776,-152,-784,-152" />
+
+<item itemtype="Connector" uid="Connector-323" startpinid="Node-104-2" endpinid="74HC138-1-!E2" pointList="-784,-152,-784,-144,-776,-144" />
+
+<item itemtype="Connector" uid="Connector-324" startpinid="Rail-105-outnod" endpinid="74HC138-1-E3" pointList="-784,-96,-784,-136,-776,-136" />
+
+<item itemtype="Connector" uid="Connector-326" startpinid="Node-107-1" endpinid="Ground-106-Gnd" pointList="-784,-328,-784,-312" />
+
+<item itemtype="Connector" uid="Connector-327" startpinid="74HC4051-2-!E" endpinid="Node-107-0" pointList="-776,-440,-784,-440,-784,-328" />
+
+<item itemtype="Connector" uid="Connector-328" startpinid="Node-107-2" endpinid="74HC4051-3-!E" pointList="-784,-328,-776,-328" />
+
+<item itemtype="Connector" uid="Connector-329" startpinid="Ground-109-Gnd" endpinid="Uno-108-GND2" pointList="-1060,-260,-1060,-276" />
+
+<item itemtype="Connector" uid="Connector-406" startpinid="Ground-135-Gnd" endpinid="AudioOut-134-rPin" pointList="-884,-336,-884,-344,-900,-344" />
+
+<item itemtype="Connector" uid="Connector-407" startpinid="Ground-136-Gnd" endpinid="AudioOut-133-rPin" pointList="-884,-448,-884,-456,-900,-456" />
+
+<item itemtype="Connector" uid="Connector-318" startpinid="74HC4051-2-Y5" endpinid="74HC4051-22-Z" pointList="-728,-456,-416,-456,-416,504,-256,504" />
+
+<item itemtype="Connector" uid="Connector-500" startpinid="Bus-279-ePin8" endpinid="74HC4051-14-Y7" pointList="-176,-472,-208,-472" />
+
+<item itemtype="Connector" uid="Connector-506" startpinid="Bus-279-ePin3" endpinid="74HC4051-14-Y2" pointList="-176,-512,-208,-512" />
+
+<item itemtype="Connector" uid="Connector-507" startpinid="74HC4051-14-Y3" endpinid="Bus-279-ePin4" pointList="-208,-504,-176,-504" />
+
+<item itemtype="Connector" uid="Connector-508" startpinid="Bus-279-ePin5" endpinid="74HC4051-14-Y4" pointList="-176,-496,-208,-496" />
+
+<item itemtype="Connector" uid="Connector-509" startpinid="74HC4051-14-Y5" endpinid="Bus-279-ePin6" pointList="-208,-488,-176,-488" />
+
+<item itemtype="Connector" uid="Connector-510" startpinid="74HC4051-14-Y6" endpinid="Bus-279-ePin7" pointList="-208,-480,-176,-480" />
+
+<item itemtype="Connector" uid="Connector-625" startpinid="Bus-315-ePin2" endpinid="74HC4051-15-Y1" pointList="-176,-432,-208,-432" />
+
+<item itemtype="Connector" uid="Connector-626" startpinid="74HC4051-15-Y7" endpinid="Bus-315-ePin8" pointList="-208,-384,-176,-384" />
+
+<item itemtype="Connector" uid="Connector-627" startpinid="Bus-315-ePin7" endpinid="74HC4051-15-Y6" pointList="-176,-392,-208,-392" />
+
+<item itemtype="Connector" uid="Connector-628" startpinid="74HC4051-15-Y5" endpinid="Bus-315-ePin6" pointList="-208,-400,-176,-400" />
+
+<item itemtype="Connector" uid="Connector-629" startpinid="Bus-315-ePin5" endpinid="74HC4051-15-Y4" pointList="-176,-408,-208,-408" />
+
+<item itemtype="Connector" uid="Connector-630" startpinid="74HC4051-15-Y3" endpinid="Bus-315-ePin4" pointList="-208,-416,-176,-416" />
+
+<item itemtype="Connector" uid="Connector-632" startpinid="74HC4051-16-Y0" endpinid="Bus-316-ePin1" pointList="-208,-328,-176,-328" />
+
+<item itemtype="Connector" uid="Connector-633" startpinid="Bus-316-ePin2" endpinid="74HC4051-16-Y1" pointList="-176,-320,-208,-320" />
+
+<item itemtype="Connector" uid="Connector-634" startpinid="74HC4051-16-Y2" endpinid="Bus-316-ePin3" pointList="-208,-312,-176,-312" />
+
+<item itemtype="Connector" uid="Connector-635" startpinid="Bus-316-ePin4" endpinid="74HC4051-16-Y3" pointList="-176,-304,-208,-304" />
+
+<item itemtype="Connector" uid="Connector-636" startpinid="74HC4051-16-Y4" endpinid="Bus-316-ePin5" pointList="-208,-296,-176,-296" />
+
+<item itemtype="Connector" uid="Connector-637" startpinid="Bus-316-ePin6" endpinid="74HC4051-16-Y5" pointList="-176,-288,-208,-288" />
+
+<item itemtype="Connector" uid="Connector-638" startpinid="74HC4051-16-Y6" endpinid="Bus-316-ePin7" pointList="-208,-280,-176,-280" />
+
+<item itemtype="Connector" uid="Connector-639" startpinid="Bus-316-ePin8" endpinid="74HC4051-16-Y7" pointList="-176,-272,-208,-272" />
+
+<item itemtype="Connector" uid="Connector-640" startpinid="74HC4051-17-Y0" endpinid="Bus-317-ePin1" pointList="-208,-240,-176,-240" />
+
+<item itemtype="Connector" uid="Connector-641" startpinid="Bus-317-ePin2" endpinid="74HC4051-17-Y1" pointList="-176,-232,-208,-232" />
+
+<item itemtype="Connector" uid="Connector-642" startpinid="74HC4051-17-Y2" endpinid="Bus-317-ePin3" pointList="-208,-224,-176,-224" />
+
+<item itemtype="Connector" uid="Connector-643" startpinid="Bus-317-ePin4" endpinid="74HC4051-17-Y3" pointList="-176,-216,-208,-216" />
+
+<item itemtype="Connector" uid="Connector-644" startpinid="74HC4051-17-Y4" endpinid="Bus-317-ePin5" pointList="-208,-208,-176,-208" />
+
+<item itemtype="Connector" uid="Connector-645" startpinid="Bus-317-ePin6" endpinid="74HC4051-17-Y5" pointList="-176,-200,-208,-200" />
+
+<item itemtype="Connector" uid="Connector-646" startpinid="74HC4051-17-Y6" endpinid="Bus-317-ePin7" pointList="-208,-192,-176,-192" />
+
+<item itemtype="Connector" uid="Connector-647" startpinid="Bus-317-ePin8" endpinid="74HC4051-17-Y7" pointList="-176,-184,-208,-184" />
+
+<item itemtype="Connector" uid="Connector-648" startpinid="74HC4051-20-Y0" endpinid="Bus-318-ePin1" pointList="-208,-128,-176,-128" />
+
+<item itemtype="Connector" uid="Connector-649" startpinid="Bus-318-ePin2" endpinid="74HC4051-20-Y1" pointList="-176,-120,-208,-120" />
+
+<item itemtype="Connector" uid="Connector-650" startpinid="74HC4051-20-Y2" endpinid="Bus-318-ePin3" pointList="-208,-112,-176,-112" />
+
+<item itemtype="Connector" uid="Connector-651" startpinid="Bus-318-ePin4" endpinid="74HC4051-20-Y3" pointList="-176,-104,-208,-104" />
+
+<item itemtype="Connector" uid="Connector-652" startpinid="74HC4051-20-Y4" endpinid="Bus-318-ePin5" pointList="-208,-96,-176,-96" />
+
+<item itemtype="Connector" uid="Connector-653" startpinid="74HC4051-20-Y5" endpinid="Bus-318-ePin6" pointList="-208,-88,-176,-88" />
+
+<item itemtype="Connector" uid="Connector-654" startpinid="Bus-318-ePin7" endpinid="74HC4051-20-Y6" pointList="-176,-80,-208,-80" />
+
+<item itemtype="Connector" uid="Connector-655" startpinid="74HC4051-20-Y7" endpinid="Bus-318-ePin8" pointList="-208,-72,-176,-72" />
+
+<item itemtype="Connector" uid="Connector-656" startpinid="Bus-319-ePin1" endpinid="74HC4051-21-Y0" pointList="-176,-40,-208,-40" />
+
+<item itemtype="Connector" uid="Connector-657" startpinid="74HC4051-21-Y1" endpinid="Bus-319-ePin2" pointList="-208,-32,-176,-32" />
+
+<item itemtype="Connector" uid="Connector-658" startpinid="Bus-319-ePin3" endpinid="74HC4051-21-Y2" pointList="-176,-24,-208,-24" />
+
+<item itemtype="Connector" uid="Connector-659" startpinid="74HC4051-21-Y3" endpinid="Bus-319-ePin4" pointList="-208,-16,-176,-16" />
+
+<item itemtype="Connector" uid="Connector-660" startpinid="Bus-319-ePin5" endpinid="74HC4051-21-Y4" pointList="-176,-8,-208,-8" />
+
+<item itemtype="Connector" uid="Connector-661" startpinid="74HC4051-21-Y5" endpinid="Bus-319-ePin6" pointList="-208,0,-176,0" />
+
+<item itemtype="Connector" uid="Connector-662" startpinid="Bus-319-ePin7" endpinid="74HC4051-21-Y6" pointList="-176,8,-208,8" />
+
+<item itemtype="Connector" uid="Connector-663" startpinid="74HC4051-21-Y7" endpinid="Bus-319-ePin8" pointList="-208,16,-176,16" />
+
+<item itemtype="Connector" uid="Connector-664" startpinid="Bus-325-ePin8" endpinid="74HC4051-23-Y7" pointList="-176,616,-208,616" />
+
+<item itemtype="Connector" uid="Connector-665" startpinid="74HC4051-23-Y6" endpinid="Bus-325-ePin7" pointList="-208,608,-176,608" />
+
+<item itemtype="Connector" uid="Connector-666" startpinid="Bus-325-ePin6" endpinid="74HC4051-23-Y5" pointList="-176,600,-208,600" />
+
+<item itemtype="Connector" uid="Connector-667" startpinid="74HC4051-23-Y4" endpinid="Bus-325-ePin5" pointList="-208,592,-176,592" />
+
+<item itemtype="Connector" uid="Connector-668" startpinid="Bus-325-ePin4" endpinid="74HC4051-23-Y3" pointList="-176,584,-208,584" />
+
+<item itemtype="Connector" uid="Connector-669" startpinid="74HC4051-23-Y2" endpinid="Bus-325-ePin3" pointList="-208,576,-176,576" />
+
+<item itemtype="Connector" uid="Connector-670" startpinid="Bus-325-ePin2" endpinid="74HC4051-23-Y1" pointList="-176,568,-208,568" />
+
+<item itemtype="Connector" uid="Connector-671" startpinid="74HC4051-23-Y0" endpinid="Bus-325-ePin1" pointList="-208,560,-176,560" />
+
+<item itemtype="Connector" uid="Connector-672" startpinid="Bus-324-ePin8" endpinid="74HC4051-22-Y7" pointList="-176,528,-208,528" />
+
+<item itemtype="Connector" uid="Connector-673" startpinid="74HC4051-22-Y6" endpinid="Bus-324-ePin7" pointList="-208,520,-176,520" />
+
+<item itemtype="Connector" uid="Connector-674" startpinid="Bus-324-ePin6" endpinid="74HC4051-22-Y5" pointList="-176,512,-208,512" />
+
+<item itemtype="Connector" uid="Connector-675" startpinid="74HC4051-22-Y4" endpinid="Bus-324-ePin5" pointList="-208,504,-176,504" />
+
+<item itemtype="Connector" uid="Connector-676" startpinid="Bus-324-ePin4" endpinid="74HC4051-22-Y3" pointList="-176,496,-208,496" />
+
+<item itemtype="Connector" uid="Connector-677" startpinid="74HC4051-22-Y2" endpinid="Bus-324-ePin3" pointList="-208,488,-176,488" />
+
+<item itemtype="Connector" uid="Connector-678" startpinid="Bus-324-ePin2" endpinid="74HC4051-22-Y1" pointList="-176,480,-208,480" />
+
+<item itemtype="Connector" uid="Connector-679" startpinid="74HC4051-22-Y0" endpinid="Bus-324-ePin1" pointList="-208,472,-176,472" />
+
+<item itemtype="Connector" uid="Connector-680" startpinid="Bus-323-ePin8" endpinid="74HC4051-25-Y7" pointList="-176,416,-208,416" />
+
+<item itemtype="Connector" uid="Connector-681" startpinid="74HC4051-25-Y6" endpinid="Bus-323-ePin7" pointList="-208,408,-176,408" />
+
+<item itemtype="Connector" uid="Connector-682" startpinid="Bus-323-ePin6" endpinid="74HC4051-25-Y5" pointList="-176,400,-208,400" />
+
+<item itemtype="Connector" uid="Connector-683" startpinid="74HC4051-25-Y4" endpinid="Bus-323-ePin5" pointList="-208,392,-176,392" />
+
+<item itemtype="Connector" uid="Connector-684" startpinid="Bus-323-ePin4" endpinid="74HC4051-25-Y3" pointList="-176,384,-208,384" />
+
+<item itemtype="Connector" uid="Connector-685" startpinid="74HC4051-25-Y2" endpinid="Bus-323-ePin3" pointList="-208,376,-176,376" />
+
+<item itemtype="Connector" uid="Connector-686" startpinid="Bus-323-ePin2" endpinid="74HC4051-25-Y1" pointList="-176,368,-208,368" />
+
+<item itemtype="Connector" uid="Connector-687" startpinid="74HC4051-25-Y0" endpinid="Bus-323-ePin1" pointList="-208,360,-176,360" />
+
+<item itemtype="Connector" uid="Connector-688" startpinid="Bus-322-ePin8" endpinid="74HC4051-24-Y7" pointList="-176,328,-208,328" />
+
+<item itemtype="Connector" uid="Connector-689" startpinid="74HC4051-24-Y6" endpinid="Bus-322-ePin7" pointList="-208,320,-176,320" />
+
+<item itemtype="Connector" uid="Connector-690" startpinid="Bus-322-ePin6" endpinid="74HC4051-24-Y5" pointList="-176,312,-208,312" />
+
+<item itemtype="Connector" uid="Connector-691" startpinid="74HC4051-24-Y4" endpinid="Bus-322-ePin5" pointList="-208,304,-176,304" />
+
+<item itemtype="Connector" uid="Connector-692" startpinid="Bus-322-ePin4" endpinid="74HC4051-24-Y3" pointList="-176,296,-208,296" />
+
+<item itemtype="Connector" uid="Connector-693" startpinid="Bus-322-ePin3" endpinid="74HC4051-24-Y2" pointList="-176,288,-208,288" />
+
+<item itemtype="Connector" uid="Connector-694" startpinid="74HC4051-24-Y1" endpinid="Bus-322-ePin2" pointList="-208,280,-176,280" />
+
+<item itemtype="Connector" uid="Connector-695" startpinid="Bus-322-ePin1" endpinid="74HC4051-24-Y0" pointList="-176,272,-208,272" />
+
+<item itemtype="Connector" uid="Connector-696" startpinid="Bus-321-ePin8" endpinid="74HC4051-19-Y7" pointList="-176,216,-208,216" />
+
+<item itemtype="Connector" uid="Connector-697" startpinid="74HC4051-19-Y6" endpinid="Bus-321-ePin7" pointList="-208,208,-176,208" />
+
+<item itemtype="Connector" uid="Connector-698" startpinid="Bus-321-ePin6" endpinid="74HC4051-19-Y5" pointList="-176,200,-208,200" />
+
+<item itemtype="Connector" uid="Connector-699" startpinid="74HC4051-19-Y4" endpinid="Bus-321-ePin5" pointList="-208,192,-176,192" />
+
+<item itemtype="Connector" uid="Connector-700" startpinid="Bus-321-ePin4" endpinid="74HC4051-19-Y3" pointList="-176,184,-208,184" />
+
+<item itemtype="Connector" uid="Connector-701" startpinid="74HC4051-19-Y2" endpinid="Bus-321-ePin3" pointList="-208,176,-176,176" />
+
+<item itemtype="Connector" uid="Connector-702" startpinid="Bus-321-ePin2" endpinid="74HC4051-19-Y1" pointList="-176,168,-208,168" />
+
+<item itemtype="Connector" uid="Connector-703" startpinid="74HC4051-19-Y0" endpinid="Bus-321-ePin1" pointList="-208,160,-176,160" />
+
+<item itemtype="Connector" uid="Connector-704" startpinid="Bus-320-ePin8" endpinid="74HC4051-18-Y7" pointList="-176,128,-208,128" />
+
+<item itemtype="Connector" uid="Connector-705" startpinid="74HC4051-18-Y6" endpinid="Bus-320-ePin7" pointList="-208,120,-176,120" />
+
+<item itemtype="Connector" uid="Connector-706" startpinid="Bus-320-ePin6" endpinid="74HC4051-18-Y5" pointList="-176,112,-208,112" />
+
+<item itemtype="Connector" uid="Connector-707" startpinid="74HC4051-18-Y4" endpinid="Bus-320-ePin5" pointList="-208,104,-176,104" />
+
+<item itemtype="Connector" uid="Connector-708" startpinid="Bus-320-ePin4" endpinid="74HC4051-18-Y3" pointList="-176,96,-208,96" />
+
+<item itemtype="Connector" uid="Connector-709" startpinid="Bus-320-ePin3" endpinid="74HC4051-18-Y2" pointList="-176,88,-208,88" />
+
+<item itemtype="Connector" uid="Connector-710" startpinid="74HC4051-18-Y1" endpinid="Bus-320-ePin2" pointList="-208,80,-176,80" />
+
+<item itemtype="Connector" uid="Connector-711" startpinid="Bus-320-ePin1" endpinid="74HC4051-18-Y0" pointList="-176,72,-208,72" />
+
+<item itemtype="Connector" uid="Connector-712" startpinid="Bus-279-ePin0" endpinid="Bus-279-ePin0" pointList="-168,-472,-168,-472" />
+
+<item itemtype="Connector" uid="Connector-998" startpinid="Bus-279-busPinI" endpinid="Bus-337-ePin0" pointList="-168,-528,-168,-688" />
+
+<item itemtype="Connector" uid="Connector-1000" startpinid="Bus-338-ePin0" endpinid="Bus-316-busPinI" pointList="-8,-688,-8,-328,-168,-328" />
+
+<item itemtype="Connector" uid="Connector-1001" startpinid="Bus-317-busPinI" endpinid="Bus-361-ePin0" pointList="-168,-240,0,-240,0,-688" />
+
+<item itemtype="Connector" uid="Connector-1002" startpinid="Bus-344-ePin0" endpinid="Bus-318-busPinI" pointList="152,-688,152,-128,-168,-128" />
+
+<item itemtype="Connector" uid="Connector-1003" startpinid="Bus-319-busPinI" endpinid="Bus-362-ePin0" pointList="-168,-40,160,-40,160,-688" />
+
+<item itemtype="Connector" uid="Connector-1004" startpinid="Bus-320-busPinI" endpinid="Bus-351-ePin0" pointList="-168,72,312,72,312,-688" />
+
+<item itemtype="Connector" uid="Connector-1005" startpinid="Bus-363-ePin0" endpinid="Bus-321-busPinI" pointList="320,-688,320,160,-168,160" />
+
+<item itemtype="Connector" uid="Connector-1006" startpinid="Bus-322-busPinI" endpinid="Bus-352-ePin0" pointList="-168,272,472,272,472,-688" />
+
+<item itemtype="Connector" uid="Connector-1007" startpinid="Bus-364-ePin0" endpinid="Bus-323-busPinI" pointList="480,-688,480,360,-168,360" />
+
+<item itemtype="Connector" uid="Connector-1008" startpinid="Bus-324-busPinI" endpinid="Bus-350-ePin0" pointList="-168,472,632,472,632,-688" />
+
+<item itemtype="Connector" uid="Connector-1009" startpinid="Bus-365-ePin0" endpinid="Bus-325-busPinI" pointList="640,-688,640,560,-168,560" />
+
+<item itemtype="Connector" uid="Connector-1108" startpinid="Switch-409-switch0pinN" endpinid="74HC4051-3-Z" pointList="-832,-352,-776,-352" />
+
+<item itemtype="Connector" uid="Connector-1109" startpinid="74HC4051-2-Z" endpinid="Switch-408-switch0pinN" pointList="-776,-464,-824,-464" />
+
+<item itemtype="Connector" uid="Connector-1244" startpinid="74HC4051-2-Y7" endpinid="Node-487-1" pointList="-728,-440,-720,-440,-720,-444" />
+
+<item itemtype="Connector" uid="Connector-1245" startpinid="Ground-486-Gnd" endpinid="Node-487-0" pointList="-720,-440,-720,-444" />
+
+<item itemtype="Connector" uid="Connector-1246" startpinid="Node-487-2" endpinid="74HC4051-2-Y6" pointList="-720,-444,-720,-448,-728,-448" />
+
+<item itemtype="Connector" uid="Connector-1251" startpinid="74HC4051-3-Y7" endpinid="Node-490-1" pointList="-728,-328,-720,-328,-720,-332" />
+
+<item itemtype="Connector" uid="Connector-1252" startpinid="Ground-488-Gnd" endpinid="Node-490-0" pointList="-720,-324,-720,-332" />
+
+<item itemtype="Connector" uid="Connector-1253" startpinid="Node-490-2" endpinid="74HC4051-3-Y6" pointList="-720,-332,-720,-336,-728,-336" />
+
+<item itemtype="Connector" uid="Connector-1070" startpinid="74HC4051-25-!E" endpinid="Node-389-1" pointList="-256,416,-264,416" />
+
+<item itemtype="Connector" uid="Connector-631" startpinid="Bus-315-ePin3" endpinid="74HC4051-15-Y2" pointList="-176,-424,-208,-424" />
+
+<item itemtype="Connector" uid="Connector-1164" startpinid="74HC4051-16-Z" endpinid="74HC4051-2-Y1" pointList="-256,-296,-352,-296,-352,-488,-728,-488" />
+
+<item itemtype="Connector" uid="Connector-1434" startpinid="Bus-279-ePin2" endpinid="74HC4051-14-Y1" pointList="-176,-520,-208,-520" />
+
+<item itemtype="Connector" uid="Connector-1577" startpinid="Node-389-2" endpinid="74HC4051-24-!E" pointList="-264,416,-264,328,-256,328" />
+
+<item itemtype="Connector" uid="Connector-1582" startpinid="Header-10-pin7" endpinid="Node-11-1" pointList="-888,-192,-808,-192" />
+
+<item itemtype="Connector" uid="Connector-1583" startpinid="Node-386-2" endpinid="74HC4051-16-!E" pointList="-264,-184,-264,-272,-256,-272" />
+
+<item itemtype="Connector" uid="Connector-1578" startpinid="Node-390-2" endpinid="74HC4051-22-!E" pointList="-264,616,-264,528,-256,528" />
+
+<item itemtype="Connector" uid="Connector-1576" startpinid="Node-388-2" endpinid="74HC4051-18-!E" pointList="-264,216,-264,128,-256,128" />
+
+<item itemtype="Connector" uid="Connector-1575" startpinid="Node-387-2" endpinid="74HC4051-20-!E" pointList="-264,16,-264,-72,-256,-72" />
+
+<item itemtype="Connector" uid="Connector-1573" startpinid="74HC4051-14-!E" endpinid="Node-568-0" pointList="-256,-472,-272,-472,-272,-384" />
+
+<item itemtype="Connector" uid="Connector-1535" startpinid="74HC4051-15-!E" endpinid="Node-568-1" pointList="-256,-384,-272,-384" />
+
+<item itemtype="Connector" uid="Connector-1061" startpinid="74HC4051-17-!E" endpinid="Node-386-1" pointList="-256,-184,-264,-184" />
+
+<item itemtype="Connector" uid="Connector-1064" startpinid="74HC4051-21-!E" endpinid="Node-387-1" pointList="-256,16,-264,16" />
+
+<item itemtype="Connector" uid="Connector-1067" startpinid="74HC4051-19-!E" endpinid="Node-388-1" pointList="-256,216,-264,216" />
+
+<item itemtype="Connector" uid="Connector-1073" startpinid="74HC4051-23-!E" endpinid="Node-390-1" pointList="-256,616,-264,616" />
+
+<item itemtype="Connector" uid="Connector-1666" startpinid="Node-389-0" endpinid="74HC138-1-!Q4" pointList="-264,416,-632,416,-632,-160,-728,-160" />
+
+<item itemtype="Connector" uid="Connector-1673" startpinid="74HC138-1-!Q5" endpinid="Node-390-0" pointList="-728,-152,-640,-152,-640,616,-264,616" />
+
+<item itemtype="Connector" uid="Connector-1675" startpinid="74HC138-1-!Q3" endpinid="Node-388-0" pointList="-728,-168,-624,-168,-624,216,-264,216" />
+
+<item itemtype="Connector" uid="Connector-1682" startpinid="Node-387-0" endpinid="74HC138-1-!Q2" pointList="-264,16,-616,16,-616,-176,-728,-176" />
+
+<item itemtype="Connector" uid="Connector-1689" startpinid="74HC138-1-!Q1" endpinid="Node-386-0" pointList="-728,-184,-264,-184" />
+
+<item itemtype="Connector" uid="Connector-1696" startpinid="Node-568-2" endpinid="74HC138-1-!Q0" pointList="-272,-384,-272,-192,-728,-192" />
+
+<item itemtype="Connector" uid="Connector-1698" startpinid="Bus-279-ePin1" endpinid="74HC4051-14-Y0" pointList="-176,-528,-208,-528" />
+
+<item itemtype="Connector" uid="Connector-1699" startpinid="74HC4051-15-Y0" endpinid="Bus-315-ePin1" pointList="-208,-440,-176,-440" />
+
+<item itemtype="Connector" uid="Connector-1700" startpinid="74HC4051-2-Y0" endpinid="74HC4051-14-Z" pointList="-728,-496,-256,-496" />
+
+<item itemtype="Connector" uid="Connector-1701" startpinid="74HC4051-15-Z" endpinid="74HC4051-3-Y0" pointList="-256,-408,-312,-408,-312,-384,-728,-384" />
+
+<item itemtype="Connector" uid="Connector-1702" startpinid="Header-10-pin4" endpinid="Node-60-1" pointList="-888,-168,-816,-168,-816,-120,-296,-120" />
+
+<item itemtype="Connector" uid="Connector-999" startpinid="Bus-354-ePin0" endpinid="Bus-315-busPinI" pointList="-160,-688,-160,-440,-168,-440" />
+
+<item itemtype="Connector" uid="Connector-1795" startpinid="WaveGen-155-outnod" endpinid="Node-599-1" pointList="-224,-848,-224,-764" />
+
+<item itemtype="Connector" uid="Connector-1796" startpinid="Bus-354-ePin1" endpinid="Node-599-0" pointList="-104,-696,-104,-764,-224,-764" />
+
+<item itemtype="Connector" uid="Connector-1797" startpinid="Node-599-2" endpinid="Bus-337-ePin1" pointList="-224,-764,-224,-696" />
+
+<item itemtype="Connector" uid="Connector-1798" startpinid="WaveGen-158-outnod" endpinid="Node-600-1" pointList="-204,-848,-204,-836,-216,-836,-216,-756" />
+
+<item itemtype="Connector" uid="Connector-1799" startpinid="Bus-337-ePin2" endpinid="Node-600-0" pointList="-216,-696,-216,-756" />
+
+<item itemtype="Connector" uid="Connector-1800" startpinid="Node-600-2" endpinid="Bus-354-ePin2" pointList="-216,-756,-112,-756,-112,-696" />
+
+<item itemtype="Connector" uid="Connector-1801" startpinid="Node-601-1" endpinid="WaveGen-160-outnod" pointList="-208,-748,-208,-828,-184,-828,-184,-848" />
+
+<item itemtype="Connector" uid="Connector-1802" startpinid="Bus-354-ePin3" endpinid="Node-601-0" pointList="-120,-696,-120,-748,-208,-748" />
+
+<item itemtype="Connector" uid="Connector-1803" startpinid="Node-601-2" endpinid="Bus-337-ePin3" pointList="-208,-748,-208,-696" />
+
+<item itemtype="Connector" uid="Connector-1804" startpinid="WaveGen-159-outnod" endpinid="Node-602-1" pointList="-164,-848,-164,-820,-200,-820,-200,-740" />
+
+<item itemtype="Connector" uid="Connector-1805" startpinid="Bus-337-ePin4" endpinid="Node-602-0" pointList="-200,-696,-200,-740" />
+
+<item itemtype="Connector" uid="Connector-1806" startpinid="Node-602-2" endpinid="Bus-354-ePin4" pointList="-200,-740,-128,-740,-128,-696" />
+
+<item itemtype="Connector" uid="Connector-1807" startpinid="Node-603-1" endpinid="WaveGen-163-outnod" pointList="-192,-732,-192,-812,-144,-812,-144,-848" />
+
+<item itemtype="Connector" uid="Connector-1808" startpinid="Bus-354-ePin5" endpinid="Node-603-0" pointList="-136,-696,-136,-732,-192,-732" />
+
+<item itemtype="Connector" uid="Connector-1809" startpinid="Node-603-2" endpinid="Bus-337-ePin5" pointList="-192,-732,-192,-696" />
+
+<item itemtype="Connector" uid="Connector-1810" startpinid="Node-604-1" endpinid="WaveGen-161-outnod" pointList="-184,-724,-184,-804,-124,-804,-124,-848" />
+
+<item itemtype="Connector" uid="Connector-1811" startpinid="Bus-337-ePin6" endpinid="Node-604-0" pointList="-184,-696,-184,-724" />
+
+<item itemtype="Connector" uid="Connector-1812" startpinid="Node-604-2" endpinid="Bus-354-ePin6" pointList="-184,-724,-144,-724,-144,-696" />
+
+<item itemtype="Connector" uid="Connector-1813" startpinid="WaveGen-164-outnod" endpinid="Node-605-1" pointList="-104,-848,-104,-796,-176,-796,-176,-716" />
+
+<item itemtype="Connector" uid="Connector-1814" startpinid="Bus-354-ePin7" endpinid="Node-605-0" pointList="-152,-696,-152,-716,-176,-716" />
+
+<item itemtype="Connector" uid="Connector-1815" startpinid="Node-605-2" endpinid="Bus-337-ePin7" pointList="-176,-716,-176,-696" />
+
+<item itemtype="Connector" uid="Connector-1820" startpinid="Node-607-1" endpinid="WaveGen-162-outnod" pointList="-168,-708,-168,-788,-84,-788,-84,-848" />
+
+<item itemtype="Connector" uid="Connector-1821" startpinid="Bus-337-ePin8" endpinid="Node-607-0" pointList="-168,-696,-168,-708" />
+
+<item itemtype="Connector" uid="Connector-1822" startpinid="Node-607-2" endpinid="Bus-354-ePin8" pointList="-168,-708,-160,-708,-160,-696" />
+
+<item itemtype="Connector" uid="Connector-1870" startpinid="WaveGen-172-outnod" endpinid="Node-609-1" pointList="-64,-848,-64,-764" />
+
+<item itemtype="Connector" uid="Connector-1871" startpinid="Bus-338-ePin1" endpinid="Node-609-0" pointList="-64,-696,-64,-764" />
+
+<item itemtype="Connector" uid="Connector-1872" startpinid="Node-609-2" endpinid="Bus-361-ePin1" pointList="-64,-764,56,-764,56,-696" />
+
+<item itemtype="Connector" uid="Connector-1873" startpinid="Node-610-1" endpinid="WaveGen-165-outnod" pointList="-56,-756,-56,-836,-44,-836,-44,-848" />
+
+<item itemtype="Connector" uid="Connector-1874" startpinid="Bus-361-ePin2" endpinid="Node-610-0" pointList="48,-696,48,-756,-56,-756" />
+
+<item itemtype="Connector" uid="Connector-1875" startpinid="Node-610-2" endpinid="Bus-338-ePin2" pointList="-56,-756,-56,-696" />
+
+<item itemtype="Connector" uid="Connector-1876" startpinid="WaveGen-171-outnod" endpinid="Node-611-1" pointList="-24,-848,-24,-828,-48,-828,-48,-748" />
+
+<item itemtype="Connector" uid="Connector-1877" startpinid="Bus-338-ePin3" endpinid="Node-611-0" pointList="-48,-696,-48,-748" />
+
+<item itemtype="Connector" uid="Connector-1878" startpinid="Node-611-2" endpinid="Bus-361-ePin3" pointList="-48,-748,40,-748,40,-696" />
+
+<item itemtype="Connector" uid="Connector-1879" startpinid="Node-612-1" endpinid="WaveGen-169-outnod" pointList="-40,-740,-40,-820,-4,-820,-4,-848" />
+
+<item itemtype="Connector" uid="Connector-1880" startpinid="Bus-361-ePin4" endpinid="Node-612-0" pointList="32,-696,32,-740,-40,-740" />
+
+<item itemtype="Connector" uid="Connector-1881" startpinid="Node-612-2" endpinid="Bus-338-ePin4" pointList="-40,-740,-40,-696" />
+
+<item itemtype="Connector" uid="Connector-1882" startpinid="WaveGen-167-outnod" endpinid="Node-613-1" pointList="16,-848,16,-812,-32,-812,-32,-732" />
+
+<item itemtype="Connector" uid="Connector-1883" startpinid="Bus-338-ePin5" endpinid="Node-613-0" pointList="-32,-696,-32,-732" />
+
+<item itemtype="Connector" uid="Connector-1884" startpinid="Node-613-2" endpinid="Bus-361-ePin5" pointList="-32,-732,24,-732,24,-696" />
+
+<item itemtype="Connector" uid="Connector-1885" startpinid="Node-614-1" endpinid="WaveGen-168-outnod" pointList="-24,-724,-24,-804,36,-804,36,-848" />
+
+<item itemtype="Connector" uid="Connector-1886" startpinid="Bus-361-ePin6" endpinid="Node-614-0" pointList="16,-696,16,-724,-24,-724" />
+
+<item itemtype="Connector" uid="Connector-1887" startpinid="Node-614-2" endpinid="Bus-338-ePin6" pointList="-24,-724,-24,-696" />
+
+<item itemtype="Connector" uid="Connector-1888" startpinid="WaveGen-170-outnod" endpinid="Node-615-1" pointList="56,-848,56,-796,-16,-796,-16,-716" />
+
+<item itemtype="Connector" uid="Connector-1889" startpinid="Bus-338-ePin7" endpinid="Node-615-0" pointList="-16,-696,-16,-716" />
+
+<item itemtype="Connector" uid="Connector-1890" startpinid="Node-615-2" endpinid="Bus-361-ePin7" pointList="-16,-716,8,-716,8,-696" />
+
+<item itemtype="Connector" uid="Connector-1891" startpinid="Node-616-1" endpinid="WaveGen-166-outnod" pointList="-8,-708,-8,-788,76,-788,76,-848" />
+
+<item itemtype="Connector" uid="Connector-1892" startpinid="Bus-361-ePin8" endpinid="Node-616-0" pointList="0,-696,0,-708,-8,-708" />
+
+<item itemtype="Connector" uid="Connector-1893" startpinid="Node-616-2" endpinid="Bus-338-ePin8" pointList="-8,-708,-8,-696" />
+
+<item itemtype="Connector" uid="Connector-1894" startpinid="WaveGen-187-outnod" endpinid="Node-617-1" pointList="96,-848,96,-764" />
+
+<item itemtype="Connector" uid="Connector-1895" startpinid="Bus-344-ePin1" endpinid="Node-617-0" pointList="96,-696,96,-764" />
+
+<item itemtype="Connector" uid="Connector-1901" startpinid="WaveGen-173-outnod" endpinid="Node-619-1" pointList="116,-848,116,-836,104,-836,104,-756" />
+
+<item itemtype="Connector" uid="Connector-1902" startpinid="Bus-344-ePin2" endpinid="Node-619-0" pointList="104,-696,104,-756" />
+
+<item itemtype="Connector" uid="Connector-1903" startpinid="Node-619-2" endpinid="Bus-362-ePin2" pointList="104,-756,208,-756,208,-696" />
+
+<item itemtype="Connector" uid="Connector-1904" startpinid="Node-620-1" endpinid="WaveGen-186-outnod" pointList="112,-748,112,-828,136,-828,136,-848" />
+
+<item itemtype="Connector" uid="Connector-1905" startpinid="Bus-362-ePin3" endpinid="Node-620-0" pointList="200,-696,200,-748,112,-748" />
+
+<item itemtype="Connector" uid="Connector-1906" startpinid="Node-620-2" endpinid="Bus-344-ePin3" pointList="112,-748,112,-696" />
+
+<item itemtype="Connector" uid="Connector-1907" startpinid="WaveGen-182-outnod" endpinid="Node-621-1" pointList="156,-848,156,-820,120,-820,120,-740" />
+
+<item itemtype="Connector" uid="Connector-1908" startpinid="Bus-344-ePin4" endpinid="Node-621-0" pointList="120,-696,120,-740" />
+
+<item itemtype="Connector" uid="Connector-1909" startpinid="Node-621-2" endpinid="Bus-362-ePin4" pointList="120,-740,192,-740,192,-696" />
+
+<item itemtype="Connector" uid="Connector-1910" startpinid="Node-622-1" endpinid="WaveGen-176-outnod" pointList="128,-732,128,-812,176,-812,176,-848" />
+
+<item itemtype="Connector" uid="Connector-1911" startpinid="Bus-362-ePin5" endpinid="Node-622-0" pointList="184,-696,184,-732,128,-732" />
+
+<item itemtype="Connector" uid="Connector-1912" startpinid="Node-622-2" endpinid="Bus-344-ePin5" pointList="128,-732,128,-696" />
+
+<item itemtype="Connector" uid="Connector-1913" startpinid="WaveGen-177-outnod" endpinid="Node-623-1" pointList="196,-848,196,-804,136,-804,136,-724" />
+
+<item itemtype="Connector" uid="Connector-1914" startpinid="Bus-344-ePin6" endpinid="Node-623-0" pointList="136,-696,136,-724" />
+
+<item itemtype="Connector" uid="Connector-1915" startpinid="Node-623-2" endpinid="Bus-362-ePin6" pointList="136,-724,176,-724,176,-696" />
+
+<item itemtype="Connector" uid="Connector-1916" startpinid="Node-624-1" endpinid="WaveGen-183-outnod" pointList="144,-716,144,-796,216,-796,216,-848" />
+
+<item itemtype="Connector" uid="Connector-1917" startpinid="Bus-362-ePin7" endpinid="Node-624-0" pointList="168,-696,168,-716,144,-716" />
+
+<item itemtype="Connector" uid="Connector-1918" startpinid="Node-624-2" endpinid="Bus-344-ePin7" pointList="144,-716,144,-696" />
+
+<item itemtype="Connector" uid="Connector-1919" startpinid="Node-625-1" endpinid="WaveGen-175-outnod" pointList="152,-708,152,-788,236,-788,236,-848" />
+
+<item itemtype="Connector" uid="Connector-1920" startpinid="Bus-362-ePin8" endpinid="Node-625-0" pointList="160,-696,160,-708,152,-708" />
+
+<item itemtype="Connector" uid="Connector-1921" startpinid="Node-625-2" endpinid="Bus-344-ePin8" pointList="152,-708,152,-696" />
+
+<item itemtype="Connector" uid="Connector-1922" startpinid="WaveGen-179-outnod" endpinid="Node-626-1" pointList="256,-848,256,-764" />
+
+<item itemtype="Connector" uid="Connector-1923" startpinid="Bus-351-ePin1" endpinid="Node-626-0" pointList="256,-696,256,-764" />
+
+<item itemtype="Connector" uid="Connector-1924" startpinid="Node-626-2" endpinid="Bus-363-ePin1" pointList="256,-764,376,-764,376,-696" />
+
+<item itemtype="Connector" uid="Connector-1925" startpinid="WaveGen-366-outnod" endpinid="Node-627-1" pointList="276,-848,276,-836,264,-836,264,-756" />
+
+<item itemtype="Connector" uid="Connector-1926" startpinid="Bus-351-ePin2" endpinid="Node-627-0" pointList="264,-696,264,-756" />
+
+<item itemtype="Connector" uid="Connector-1927" startpinid="Node-627-2" endpinid="Bus-363-ePin2" pointList="264,-756,368,-756,368,-696" />
+
+<item itemtype="Connector" uid="Connector-1928" startpinid="WaveGen-178-outnod" endpinid="Node-628-1" pointList="296,-848,296,-828,272,-828,272,-748" />
+
+<item itemtype="Connector" uid="Connector-1929" startpinid="Bus-363-ePin3" endpinid="Node-628-0" pointList="360,-696,360,-748,272,-748" />
+
+<item itemtype="Connector" uid="Connector-1930" startpinid="Node-628-2" endpinid="Bus-351-ePin3" pointList="272,-748,272,-696" />
+
+<item itemtype="Connector" uid="Connector-1931" startpinid="Node-629-1" endpinid="WaveGen-180-outnod" pointList="280,-740,280,-820,316,-820,316,-848" />
+
+<item itemtype="Connector" uid="Connector-1932" startpinid="Bus-351-ePin4" endpinid="Node-629-0" pointList="280,-696,280,-740" />
+
+<item itemtype="Connector" uid="Connector-1933" startpinid="Node-629-2" endpinid="Bus-363-ePin4" pointList="280,-740,352,-740,352,-696" />
+
+<item itemtype="Connector" uid="Connector-1934" startpinid="WaveGen-185-outnod" endpinid="Node-630-1" pointList="336,-848,336,-812,288,-812,288,-732" />
+
+<item itemtype="Connector" uid="Connector-1935" startpinid="Bus-363-ePin5" endpinid="Node-630-0" pointList="344,-696,344,-732,288,-732" />
+
+<item itemtype="Connector" uid="Connector-1936" startpinid="Node-630-2" endpinid="Bus-351-ePin5" pointList="288,-732,288,-696" />
+
+<item itemtype="Connector" uid="Connector-1937" startpinid="Node-631-1" endpinid="WaveGen-174-outnod" pointList="296,-724,296,-804,356,-804,356,-848" />
+
+<item itemtype="Connector" uid="Connector-1938" startpinid="Bus-351-ePin6" endpinid="Node-631-0" pointList="296,-696,296,-724" />
+
+<item itemtype="Connector" uid="Connector-1939" startpinid="Node-631-2" endpinid="Bus-363-ePin6" pointList="296,-724,336,-724,336,-696" />
+
+<item itemtype="Connector" uid="Connector-1940" startpinid="WaveGen-181-outnod" endpinid="Node-632-1" pointList="376,-848,376,-796,304,-796,304,-716" />
+
+<item itemtype="Connector" uid="Connector-1941" startpinid="Bus-363-ePin7" endpinid="Node-632-0" pointList="328,-696,328,-716,304,-716" />
+
+<item itemtype="Connector" uid="Connector-1942" startpinid="Node-632-2" endpinid="Bus-351-ePin7" pointList="304,-716,304,-696" />
+
+<item itemtype="Connector" uid="Connector-1943" startpinid="Node-633-1" endpinid="WaveGen-275-outnod" pointList="312,-708,312,-788,396,-788,396,-848" />
+
+<item itemtype="Connector" uid="Connector-1944" startpinid="Bus-351-ePin8" endpinid="Node-633-0" pointList="312,-696,312,-708" />
+
+<item itemtype="Connector" uid="Connector-1945" startpinid="Node-633-2" endpinid="Bus-363-ePin8" pointList="312,-708,320,-708,320,-696" />
+
+<item itemtype="Connector" uid="Connector-1946" startpinid="Node-634-1" endpinid="WaveGen-188-outnod" pointList="416,-764,416,-848" />
+
+<item itemtype="Connector" uid="Connector-1947" startpinid="Bus-352-ePin1" endpinid="Node-634-0" pointList="416,-696,416,-764" />
+
+<item itemtype="Connector" uid="Connector-1948" startpinid="Node-634-2" endpinid="Bus-364-ePin1" pointList="416,-764,536,-764,536,-696" />
+
+<item itemtype="Connector" uid="Connector-1949" startpinid="WaveGen-204-outnod" endpinid="Node-635-1" pointList="436,-848,436,-836,424,-836,424,-756" />
+
+<item itemtype="Connector" uid="Connector-1950" startpinid="Bus-364-ePin2" endpinid="Node-635-0" pointList="528,-696,528,-756,424,-756" />
+
+<item itemtype="Connector" uid="Connector-1951" startpinid="Node-635-2" endpinid="Bus-352-ePin2" pointList="424,-756,424,-696" />
+
+<item itemtype="Connector" uid="Connector-1952" startpinid="Node-636-1" endpinid="WaveGen-189-outnod" pointList="432,-748,432,-828,456,-828,456,-848" />
+
+<item itemtype="Connector" uid="Connector-1953" startpinid="Bus-352-ePin3" endpinid="Node-636-0" pointList="432,-696,432,-748" />
+
+<item itemtype="Connector" uid="Connector-1954" startpinid="Node-636-2" endpinid="Bus-364-ePin3" pointList="432,-748,520,-748,520,-696" />
+
+<item itemtype="Connector" uid="Connector-1955" startpinid="WaveGen-198-outnod" endpinid="Node-637-1" pointList="476,-848,476,-820,440,-820,440,-740" />
+
+<item itemtype="Connector" uid="Connector-1956" startpinid="Bus-364-ePin4" endpinid="Node-637-0" pointList="512,-696,512,-740,440,-740" />
+
+<item itemtype="Connector" uid="Connector-1957" startpinid="Node-637-2" endpinid="Bus-352-ePin4" pointList="440,-740,440,-696" />
+
+<item itemtype="Connector" uid="Connector-1958" startpinid="Node-638-1" endpinid="WaveGen-203-outnod" pointList="448,-732,448,-812,496,-812,496,-848" />
+
+<item itemtype="Connector" uid="Connector-1959" startpinid="Bus-352-ePin5" endpinid="Node-638-0" pointList="448,-696,448,-732" />
+
+<item itemtype="Connector" uid="Connector-1960" startpinid="Node-638-2" endpinid="Bus-364-ePin5" pointList="448,-732,504,-732,504,-696" />
+
+<item itemtype="Connector" uid="Connector-1961" startpinid="WaveGen-202-outnod" endpinid="Node-639-1" pointList="516,-848,516,-804,456,-804,456,-724" />
+
+<item itemtype="Connector" uid="Connector-1962" startpinid="Bus-364-ePin6" endpinid="Node-639-0" pointList="496,-696,496,-724,456,-724" />
+
+<item itemtype="Connector" uid="Connector-1963" startpinid="Node-639-2" endpinid="Bus-352-ePin6" pointList="456,-724,456,-696" />
+
+<item itemtype="Connector" uid="Connector-1967" startpinid="Node-641-1" endpinid="WaveGen-336-outnod" pointList="464,-716,464,-796,536,-796,536,-848" />
+
+<item itemtype="Connector" uid="Connector-1968" startpinid="Bus-352-ePin7" endpinid="Node-641-0" pointList="464,-696,464,-716" />
+
+<item itemtype="Connector" uid="Connector-1969" startpinid="Node-641-2" endpinid="Bus-364-ePin7" pointList="464,-716,488,-716,488,-696" />
+
+<item itemtype="Connector" uid="Connector-1970" startpinid="WaveGen-201-outnod" endpinid="Node-642-1" pointList="556,-848,556,-788,472,-788,472,-708" />
+
+<item itemtype="Connector" uid="Connector-1971" startpinid="Bus-364-ePin8" endpinid="Node-642-0" pointList="480,-696,480,-708,472,-708" />
+
+<item itemtype="Connector" uid="Connector-1972" startpinid="Node-642-2" endpinid="Bus-352-ePin8" pointList="472,-708,472,-696" />
+
+<item itemtype="Connector" uid="Connector-1973" startpinid="WaveGen-191-outnod" endpinid="Node-643-1" pointList="576,-848,576,-764" />
+
+<item itemtype="Connector" uid="Connector-1974" startpinid="Bus-350-ePin1" endpinid="Node-643-0" pointList="576,-696,576,-764" />
+
+<item itemtype="Connector" uid="Connector-1975" startpinid="Node-643-2" endpinid="Bus-365-ePin1" pointList="576,-764,696,-764,696,-696" />
+
+<item itemtype="Connector" uid="Connector-2005" startpinid="WaveGen-196-outnod" endpinid="Node-653-1" pointList="616,-848,616,-828,592,-828,592,-748" />
+
+<item itemtype="Connector" uid="Connector-2006" startpinid="Bus-350-ePin3" endpinid="Node-653-0" pointList="592,-696,592,-748" />
+
+<item itemtype="Connector" uid="Connector-2007" startpinid="Node-653-2" endpinid="Bus-365-ePin3" pointList="592,-748,680,-748,680,-696" />
+
+<item itemtype="Connector" uid="Connector-2008" startpinid="WaveGen-192-outnod" endpinid="Node-654-1" pointList="636,-848,636,-820,600,-820,600,-740" />
+
+<item itemtype="Connector" uid="Connector-2009" startpinid="Bus-365-ePin4" endpinid="Node-654-0" pointList="672,-696,672,-740,600,-740" />
+
+<item itemtype="Connector" uid="Connector-2010" startpinid="Node-654-2" endpinid="Bus-350-ePin4" pointList="600,-740,600,-696" />
+
+<item itemtype="Connector" uid="Connector-2023" startpinid="WaveGen-195-outnod" endpinid="Node-659-1" pointList="596,-848,596,-836,584,-836,584,-756" />
+
+<item itemtype="Connector" uid="Connector-2024" startpinid="Bus-365-ePin2" endpinid="Node-659-0" pointList="688,-696,688,-756,584,-756" />
+
+<item itemtype="Connector" uid="Connector-2025" startpinid="Node-659-2" endpinid="Bus-350-ePin2" pointList="584,-756,584,-696" />
+
+<item itemtype="Connector" uid="Connector-2051" startpinid="Bus-365-ePin6" endpinid="Node-670-0" pointList="656,-696,656,-724" />
+
+<item itemtype="Connector" uid="Connector-2104" startpinid="Node-685-2" endpinid="Bus-350-ePin6" pointList="616,-724,616,-696" />
+
+<item itemtype="Connector" uid="Connector-2111" startpinid="Bus-350-ePin7" endpinid="Node-687-1" pointList="624,-696,624,-724" />
+
+<item itemtype="Connector" uid="Connector-2113" startpinid="Node-687-2" endpinid="Node-685-0" pointList="624,-724,616,-724" />
+
+<item itemtype="Connector" uid="Connector-2114" startpinid="Bus-350-ePin8" endpinid="Node-688-1" pointList="632,-696,632,-724" />
+
+<item itemtype="Connector" uid="Connector-2116" startpinid="Node-688-2" endpinid="Node-687-0" pointList="632,-724,624,-724" />
+
+<item itemtype="Connector" uid="Connector-2120" startpinid="Bus-350-ePin5" endpinid="Node-685-1" pointList="608,-696,608,-724,616,-724" />
+
+<item itemtype="Connector" uid="Connector-2121" startpinid="Bus-365-ePin5" endpinid="Node-690-1" pointList="664,-696,664,-724" />
+
+<item itemtype="Connector" uid="Connector-2122" startpinid="WaveGen-669-outnod" endpinid="Node-690-0" pointList="744,-776,744,-724,664,-724" />
+
+<item itemtype="Connector" uid="Connector-2123" startpinid="Node-690-2" endpinid="Node-670-1" pointList="664,-724,656,-724" />
+
+<item itemtype="Connector" uid="Connector-2124" startpinid="Bus-365-ePin7" endpinid="Node-691-1" pointList="648,-696,648,-724" />
+
+<item itemtype="Connector" uid="Connector-2125" startpinid="Node-670-2" endpinid="Node-691-0" pointList="656,-724,648,-724" />
+
+<item itemtype="Connector" uid="Connector-2127" startpinid="Bus-365-ePin8" endpinid="Node-692-1" pointList="640,-696,640,-724" />
+
+<item itemtype="Connector" uid="Connector-2128" startpinid="Node-691-2" endpinid="Node-692-0" pointList="648,-724,640,-724" />
+
+<item itemtype="Connector" uid="Connector-2129" startpinid="Node-692-2" endpinid="Node-688-0" pointList="640,-724,632,-724" />
+
+<item itemtype="Connector" uid="Connector-143" startpinid="Node-61-2" endpinid="Node-56-0" pointList="-288,-112,-288,-32" />
+
+<item itemtype="Connector" uid="Connector-142" startpinid="Node-29-2" endpinid="Node-61-0" pointList="-288,-120,-288,-112" />
+
+<item itemtype="Connector" uid="Connector-2208" startpinid="Node-61-1" endpinid="Header-10-pin3" pointList="-288,-112,-824,-112,-824,-160,-888,-160" />
+
+<item itemtype="Connector" uid="Connector-2232" startpinid="Header-10-pin2" endpinid="Node-62-1" pointList="-888,-152,-832,-152,-832,-104,-280,-104" />
+
+<item itemtype="Connector" uid="Connector-2242" startpinid="Node-731-1" endpinid="Uno-108-A0" pointList="-876,-464,-876,-500,-1140,-500,-1140,-420" />
+
+<item itemtype="Connector" uid="Connector-2244" startpinid="Node-731-2" endpinid="AudioOut-133-lPin" pointList="-876,-464,-900,-464" />
+
+<item itemtype="Connector" uid="Connector-2245" startpinid="Uno-108-A1" endpinid="Node-732-1" pointList="-1148,-420,-1148,-516,-868,-516,-868,-352" />
+
+<item itemtype="Connector" uid="Connector-2247" startpinid="Node-732-2" endpinid="Switch-409-pinP0" pointList="-868,-352,-864,-352" />
+
+<item itemtype="Connector" uid="Connector-2264" startpinid="SerialTerm-668-pin1" endpinid="Uno-108-A3" pointList="-1252,-488,-1164,-488,-1164,-420" />
+
+<item itemtype="Connector" uid="Connector-2265" startpinid="SerialTerm-668-pin0" endpinid="Uno-108-A2" pointList="-1252,-504,-1156,-504,-1156,-420" />
+
+<item itemtype="Connector" uid="Connector-2272" startpinid="Switch-408-pinP0" endpinid="Node-731-0" pointList="-856,-464,-876,-464" />
+
+<item itemtype="Connector" uid="Connector-2273" startpinid="AudioOut-134-lPin" endpinid="Node-732-0" pointList="-900,-352,-868,-352" />
+
+<item itemtype="Connector" uid="Connector-2279" startpinid="Node-734-1" endpinid="LAnalizer-119-Pin0" pointList="-1164,-168,-1164,-4,-1060,-4" />
+
+<item itemtype="Connector" uid="Connector-2280" startpinid="Header-10-pin12" endpinid="Node-734-0" pointList="-896,-168,-1164,-168" />
+
+<item itemtype="Connector" uid="Connector-2281" startpinid="Node-734-2" endpinid="Uno-108-2" pointList="-1164,-168,-1164,-276" />
+
+<item itemtype="Connector" uid="Connector-2282" startpinid="Node-735-1" endpinid="LAnalizer-119-Pin1" pointList="-1156,-160,-1156,12,-1060,12" />
+
+<item itemtype="Connector" uid="Connector-2283" startpinid="Header-10-pin11" endpinid="Node-735-0" pointList="-896,-160,-1156,-160" />
+
+<item itemtype="Connector" uid="Connector-2284" startpinid="Node-735-2" endpinid="Uno-108-3" pointList="-1156,-160,-1156,-276" />
+
+<item itemtype="Connector" uid="Connector-2285" startpinid="Node-736-1" endpinid="LAnalizer-119-Pin2" pointList="-1148,-152,-1148,28,-1060,28" />
+
+<item itemtype="Connector" uid="Connector-2286" startpinid="Uno-108-4" endpinid="Node-736-0" pointList="-1148,-276,-1148,-152" />
+
+<item itemtype="Connector" uid="Connector-2287" startpinid="Node-736-2" endpinid="Header-10-pin10" pointList="-1148,-152,-896,-152" />
+
+<item itemtype="Connector" uid="Connector-2288" startpinid="Node-737-1" endpinid="LAnalizer-119-Pin5" pointList="-1140,-192,-1140,76,-1060,76" />
+
+<item itemtype="Connector" uid="Connector-2289" startpinid="Uno-108-5" endpinid="Node-737-0" pointList="-1140,-276,-1140,-192" />
+
+<item itemtype="Connector" uid="Connector-2290" startpinid="Node-737-2" endpinid="Header-10-pin15" pointList="-1140,-192,-896,-192" />
+
+<item itemtype="Connector" uid="Connector-2294" startpinid="Node-739-1" endpinid="LAnalizer-119-Pin6" pointList="-1132,-184,-1132,92,-1060,92" />
+
+<item itemtype="Connector" uid="Connector-2295" startpinid="Header-10-pin14" endpinid="Node-739-0" pointList="-896,-184,-1132,-184" />
+
+<item itemtype="Connector" uid="Connector-2296" startpinid="Node-739-2" endpinid="Uno-108-6" pointList="-1132,-184,-1132,-276" />
+
+<item itemtype="Connector" uid="Connector-2297" startpinid="Node-740-1" endpinid="LAnalizer-119-Pin7" pointList="-1124,-176,-1124,108,-1060,108" />
+
+<item itemtype="Connector" uid="Connector-2298" startpinid="Header-10-pin13" endpinid="Node-740-0" pointList="-896,-176,-1124,-176" />
+
+<item itemtype="Connector" uid="Connector-2299" startpinid="Node-740-2" endpinid="Uno-108-7" pointList="-1124,-176,-1124,-276" />
+
+<item itemtype="Connector" uid="Connector-1896" startpinid="Node-617-2" endpinid="Bus-362-ePin1" pointList="96,-764,216,-764,216,-696" />
+
+</circuit>

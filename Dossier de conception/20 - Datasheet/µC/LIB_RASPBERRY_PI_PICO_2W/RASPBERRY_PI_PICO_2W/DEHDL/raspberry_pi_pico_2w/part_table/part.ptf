@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'RASPBERRY_PI_PICO_2W'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "RASPBERRY-PI", "RASPBERRY PI PICO 2W" (!) = "", "RASPBERRYPIPICO2W", "Other", "", "", "", "", "An RP2350-based microcontroller board with wireless. 1mm thick PCB with 0.1" through-hole pins also with edge castellations,40-pin 21mm51mm 'DIP' style", "https://datasheets.raspberrypi.com/picow/pico-2-w-datasheet.pdf", "1 mm"
+END_PART
+
+END.

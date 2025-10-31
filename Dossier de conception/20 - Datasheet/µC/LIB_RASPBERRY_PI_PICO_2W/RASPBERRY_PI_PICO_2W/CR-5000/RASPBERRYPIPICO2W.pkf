@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "RASPBERRYPIPICO2W"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "RASPBERRYPIPICO2W")
+        (spec "default")
+    )
+)

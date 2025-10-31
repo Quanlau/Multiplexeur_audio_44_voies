@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "TDA7297"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2020-10-17-21:31:11)
+    (mountForm default
+        (footprintRef "TDA7297")
+        (spec "System")
+    )
+)

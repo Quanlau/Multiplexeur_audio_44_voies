@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=LM2776DBVR
+PartCategory=Integrated Circuit
+PackageCategory=SOT23 (6-Pin)
+PinCount=6
+Version=2.1
+Released=2017-12-05 13:38:51
+Downloaded=2025-02-17 22:29:44
+3D=Y

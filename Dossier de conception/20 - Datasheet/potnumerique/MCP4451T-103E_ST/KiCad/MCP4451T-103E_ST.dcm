@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MCP4451T-103E_ST
+D Digital Potentiometer ICs 10k,I2C,quadchan 8b
+K
+F https://ww1.microchip.com/downloads/en/DeviceDoc/MCP4451.pdf
+$ENDCMP
+#
+#End Doc Library

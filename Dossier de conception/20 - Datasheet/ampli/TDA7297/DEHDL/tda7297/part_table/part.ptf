@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'TDA7297'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "STMicroelectronics", "TDA7297" (!) = "", "TDA7297", "Other", "511-TDA7297", "https://www.mouser.co.uk/ProductDetail/STMicroelectronics/TDA7297?qs=JquAdH79urblF9VEwQKE5Q%3D%3D", "TDA7297", "https://www.arrow.com/en/products/tda7297/stmicroelectronics?region=nac", "Audio Amplifiers 15W Dual Bridge Amp", "https://www.st.com/resource/en/datasheet/tda7297.pdf", "17.75 mm"
+END_PART
+
+END.

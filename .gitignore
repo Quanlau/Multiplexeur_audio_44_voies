@@ -1,0 +1,10 @@
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Fichiers binaires bruts
+*.raw
+
+# Autres fichiers de compilation si tu en as
+# ...

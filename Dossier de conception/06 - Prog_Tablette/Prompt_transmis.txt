@@ -1,0 +1,5 @@
+Garde en memoire en permanence que je suis un débutant et que tu dois me guider clic par clic, etape validé par étape validé. Je te dis ok pour l'étape, tu me donne la suivante. C'est toi qui mene le deboguage et la programmation.
+
+je t'ai mis mon code de l'application et le code coté raspberry pico2W
+
+Allons y par étape, je veux connecter la tablette au pico2W, et temporairement, pour tester, le bouton gauche de la tablette allume/eteint la led

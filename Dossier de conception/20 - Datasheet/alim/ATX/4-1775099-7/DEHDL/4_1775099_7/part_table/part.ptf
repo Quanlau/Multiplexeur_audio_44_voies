@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '4_1775099_7'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "TE Connectivity", "4-1775099-7" (!) = "", "417750997", "Other", "571-4-1775099-7", "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/4-1775099-7?qs=VQQJpI8jbLRSzYTAj2%252BbrA%3D%3D", "", "", "Connector Header Through Hole 20 position 0.165" (4.20mm)", "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1775099&DocType=Customer+Drawing&DocLang=English&DocFormat=pdf&PartCntxt=4-1775099-7", "13 mm"
+END_PART
+
+END.

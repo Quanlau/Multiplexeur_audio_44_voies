@@ -1,0 +1,68 @@
+(Japanese_coding: sjis)
+(function "ECS_889945"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2020-01-07-09:31:44)
+    (utime 2023-03-07-16:10:32)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "637-20ABPE")
+)
+
+
+(pinAssign "ECS_889945"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2020-01-07-09:31:44)
+    (utime 2023-03-07-16:10:32)
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_889945")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "637-20ABPE")
+)
+
+
+(part "637-20ABPE"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2020-01-07-09:31:44)
+    (utime 2023-03-07-16:10:32)
+    (packageRef "637-20ABPE")
+    (pinAssignRef "ECS_889945")
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "YES")
+    (property "refDesPrefix" "U")
+    (property "description" "Heat Sinks High-Efficiency Heatsink For Vertical Board Mounting for TO-220, 50.8mm Height")
+    (property "Manufacturer_Name" "Wakefield Thermal")
+    (property "Manufacturer_Part_Number" "637-20ABPE")
+    (property "Mouser_Part_Number" "567-637-20ABPE")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wakefield-Vette/637-20ABPE/?qs=1%252ByrAFyf4wH6gpmw0pe9%2FQ%3D%3D")
+    (property "Arrow_Part_Number" "")
+    (property "Arrow_Price/Stock" "")
+    (property "Datasheet_Link" "https://componentsearchengine.com/Datasheets/1/637-20ABPE.pdf")
+    (property "compAreaTopHeight" 50.8)
+)
+
+

@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '637_20ABPE'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Wakefield Thermal", "637-20ABPE" (!) = "", "63720ABPE", "Other", "567-637-20ABPE", "https://www.mouser.co.uk/ProductDetail/Wakefield-Vette/637-20ABPE/?qs=1%252ByrAFyf4wH6gpmw0pe9%2FQ%3D%3D", "", "", "Heat Sinks High-Efficiency Heatsink For Vertical Board Mounting for TO-220, 50.8mm Height", "https://componentsearchengine.com/Datasheets/1/637-20ABPE.pdf", "50.8 mm"
+END_PART
+
+END.

@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'D5V0L2B3SO_7'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Diodes Incorporated", "D5V0L2B3SO-7" (!) = "", "SOT96P240X110-3N", "SOT23 (3-Pin)", "621-D5V0L2B3SO-7", "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/D5V0L2B3SO-7?qs=gfe7vQ8txpUquk%252BAuXNSLw%3D%3D", "D5V0L2B3SO-7", "https://www.arrow.com/en/products/d5v0l2b3so-7/diodes-incorporated?region=nac", "TVS,Diode,Array,ESD,Sup,+/-30KV,SOT23 DiodesZetex D5V0L2B3SO-7, Bi-Directional TVS Diode Array Array, 14V, 84W, 3-Pin SOT-23", "https://www.diodes.com//assets/Datasheets/D5V0L2B3SO.pdf", "1.1 mm"
+END_PART
+
+END.

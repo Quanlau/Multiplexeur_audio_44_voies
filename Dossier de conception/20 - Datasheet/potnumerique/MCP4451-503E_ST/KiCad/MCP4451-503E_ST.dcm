@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MCP4451-503E_ST
+D Digital Potentiometer ICs
+K
+F http://ww1.microchip.com/downloads/en/DeviceDoc/MCP4451.pdf
+$ENDCMP
+#
+#End Doc Library

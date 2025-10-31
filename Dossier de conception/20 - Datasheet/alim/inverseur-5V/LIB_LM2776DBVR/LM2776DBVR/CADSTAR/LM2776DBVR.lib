@@ -1,0 +1,18 @@
+.LM2776DBVR :1 ;Switched Capacitor Inverter
+SOT95P280X145-6N
+*STM IC
+*NGS
+*PLB 1="VOUT" 2="GND" 3="VIN" 4="EN" 5="C1+" 6="C1-"
+*MXP 6
+*DFN LM2776DBVR
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (LM2776DBVR)
+~!Mouser Part Number (595-LM2776DBVR)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LM2776DBVR?qs=GJ%2F2ZGcr5uNWFBSWrQXDWw%3D%3D)
+~!Arrow Part Number (LM2776DBVR)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/lm2776dbvr/texas-instruments?utm_currency=USD&region=nac)
+~!Link Datasheet (http://www.ti.com/lit/gpn/lm2776)
+~!Height (1.45mm)
+~!3D_Model (LM2776DBVR)
+LM2776DBVR
+1.1!U 2.1!U 3.1!U 6.1!U 5.1!U 4.1!U 

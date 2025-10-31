@@ -1,0 +1,11 @@
+* G:\Mon Drive\241212 - Projet industriel\08 - Etude\Etude du filtre passe bande\Filtre H\filtreH.asc
+R1 N002 N001 10k
+V1 N001 0 SINE() AC .7
+C3 N003 N002 1µ
+R2 N002 0 12k
+C1 N002 0 560p
+R§Pot_num1 N003 0 {pot_value}
+.ac oct 10000 10 1000K
+.step param pot_value list 1 1k 5k 10k
+.backanno
+.end

@@ -1,0 +1,9 @@
+Manufacturer=RASPBERRY-PI
+PartNumber=RASPBERRY PI PICO 2W
+PartCategory=Integrated Circuit
+PackageCategory=Other
+PinCount=46
+Version=1.5
+Released=2024-12-29 09:04:34
+Downloaded=2025-01-18 21:07:15
+3D=N

@@ -1,0 +1,9 @@
+Manufacturer=Diodes Incorporated
+PartNumber=D5V0L2B3SO-7
+PartCategory=TVS Diode (Bi-directional)
+PackageCategory=SOT23 (3-Pin)
+PinCount=3
+Version=5.1
+Released=2016-02-11 09:43:29
+Downloaded=2025-01-20 20:44:37
+3D=Y

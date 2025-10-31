@@ -1,0 +1,9 @@
+Manufacturer=Microchip
+PartNumber=MCP4451T-103E/ST
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=20
+Version=1.1
+Released=2022-04-28 08:21:37
+Downloaded=2025-02-09 16:38:58
+3D=Y

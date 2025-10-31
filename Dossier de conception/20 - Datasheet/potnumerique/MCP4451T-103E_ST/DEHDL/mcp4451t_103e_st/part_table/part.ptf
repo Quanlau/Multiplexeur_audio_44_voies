@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'MCP4451T_103E_ST'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Microchip", "MCP4451T-103E/ST" (!) = "", "SOP65P640X120-20N", "Small Outline Packages", "579-MCP4451T-103E/ST", "https://www.mouser.co.uk/ProductDetail/Microchip-Technology/MCP4451T-103E-ST?qs=AU9dwobXBbDXUcz4tdywhw%3D%3D", "MCP4451T-103E/ST", "https://www.arrow.com/en/products/mcp4451t-103est/microchip-technology", "Digital Potentiometer ICs 10k,I2C,quadchan 8b", "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP4451.pdf", "1.2 mm"
+END_PART
+
+END.

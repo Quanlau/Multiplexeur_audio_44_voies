@@ -1,0 +1,9 @@
+Manufacturer=Microchip
+PartNumber=MCP4451-503E/ST
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=20
+Version=2.1
+Released=2020-02-13 03:09:57
+Downloaded=2025-01-29 17:41:18
+3D=Y

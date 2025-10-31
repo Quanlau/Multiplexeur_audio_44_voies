@@ -1,0 +1,6 @@
+Vout=vréf×(1+r2/r1)
+1+r2/r1=Vout/vréf
+r2=((Vout/vréf)-1)*r1
+R1=1K
+R2=((18/1.25)-1)*10^3
+R2=13400ohm a mi parcour d'un potard de 13400*2= =26800=26.8K

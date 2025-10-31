@@ -1,0 +1,9 @@
+Manufacturer=STMicroelectronics
+PartNumber=TDA7297
+PartCategory=Integrated Circuit
+PackageCategory=Other
+PinCount=15
+Version=1.2
+Released=2020-10-17 21:31:11
+Downloaded=2025-01-18 09:00:21
+3D=Y

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LM2776DBVR
+D Switched Capacitor Inverter
+K
+F http://www.ti.com/lit/gpn/lm2776
+$ENDCMP
+#
+#End Doc Library
